@@ -19,4 +19,8 @@ Add the entry at the end of the crontab file:
 ```
 @reboot docker run --privileged --rm tonistiigi/binfmt --install all
 ```
+Alternatively, if already on a 64-bit machine and only require running X6_64 (Intel & AMD) architecture, use the following instead to keep it lightweight.
+```
+@reboot sudo docker run --rm --privileged aptman/qus -s -- -p x86_64
+```
 Save the file. Now the emulation layer will be loaded on system startup.
