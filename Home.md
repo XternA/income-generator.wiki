@@ -1,3 +1,3 @@
-Welcome to the Income Generator wiki!
+#  Welcome to the Income Generator wiki!
 
 Work in progress... 👷🏻
