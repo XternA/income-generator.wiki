@@ -2,6 +2,7 @@
 * A 64-bit operating system is strongly recommended.
 * A minimum of 4GB RAM is strongly recommended to avoid system swaps, slowdowns and future expansions.
 * Virtualization must be enabled in the BIOS to use Docker.
+* Git is available to clone the project and perform updates directly from the tool.
 * Latest version of Docker must already be installed which includes Docker compose, and auto-run on startup to run the stack. Follow the guide to your platform https://docs.docker.com/get-docker to install to use the built-in script tool.
 
 # ARM Devices
