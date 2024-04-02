@@ -6,4 +6,4 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 
 ### About
 1. [About Income Generator](wiki/About-Income-Generator)
-2. [About Unused Bandwidth](wiki/About-Income-Generator#about-unused-bandwidth)
+2. [About Unused Bandwidth](wiki/About-Income-Generator#about-unused-internet-bandwidth)
