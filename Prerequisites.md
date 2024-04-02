@@ -23,4 +23,4 @@ Alternatively, if already on a 64-bit machine and only require running X6_64 (In
 ```
 @reboot sudo docker run --rm --privileged aptman/qus -s -- -p x86_64
 ```
-Save the file. Now the emulation layer will be loaded on system startup.
+Save the file. Now the emulation layer will be loaded on system startup. Reboot the instance for the changes to apply.
