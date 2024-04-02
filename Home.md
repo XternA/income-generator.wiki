@@ -4,4 +4,5 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 
 > **Note:** *As with any Wiki, this documentation is a constant work-in-progress.*
 
-Work in progress... 👷🏻
+### About
+1. [About Income Generator](wiki/About-Income-Generator)
