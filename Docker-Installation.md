@@ -29,7 +29,7 @@ The only thing that needs doing is to ensure the Docker Engine is started every 
 
 Open the Docker Desktop UI and navigate to the settings ⚙️ panel.
 
-<img src="https://github.com/XternA/income-generator/assets/9136075/a4628f59-3365-4370-be45-4badfabb6545" width=60% height=60%>
+<img src="https://github.com/XternA/income-generator/assets/9136075/a4628f59-3365-4370-be45-4badfabb6545" width=80% height=80%>
 
 1. Check `Start Docker Desktop`
     - This will start the Docker Engine on host system startup.
