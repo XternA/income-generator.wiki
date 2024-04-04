@@ -20,7 +20,5 @@ There are two ways to achieve this:
 * Run option `Setup Configuration` - Preserves resource limit set and existing app credential configs.
 * Run option `Reset all back to default` - Will reset everything including resource limits and all app credentials previously set will be cleared.
 
-
 ***
-
 The `.env` file is where the underlying configurations are stored.
