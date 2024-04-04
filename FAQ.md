@@ -17,6 +17,16 @@ RAM resource usage has always remained below 500MB and if the usage exceeds the 
 
 Network usage isn't continuous but sporadic as the applications are only pinged when required, therefore never exceeding 1 Mbps bandwidth.
 
+## What's the Monthly Income?
+This will vary based on multiple factors:
+* The type of IP address used and the region.
+* The number of devices/IP addresses.
+* The internet speed and network quality.
+* Demand for data from the application. No demand means no earning.
+* Device uptime.
+
+Typically if the device is running 24/7 with enough traffic then the earnings will go up. You could expect to earn around $10-$20 per month. A good example is to run it on a Raspberry Pi 3/4, which uses very little resources and electricity, making it perfect to run 24/7.
+
 ## Some Apps Arent Working. Is This Normal?
 Sometimes, some of the applications despite being deployed successfully and shown as running when viewing the status, might not be running properly when we inspect the logs.
 
