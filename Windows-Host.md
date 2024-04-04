@@ -10,10 +10,30 @@ wsl
 ```
 You will now be in Linux userspace.
 
-Now you can follow the commands and setups for getting and registering the tool to be used.
+Then run these commands:
+```
+# Change to the home directory
+cd ~/
 
-If all goes accordingly, you should be able to just run the tool with the command:
+# Clone the repository
+git clone --depth=1 https://github.com/XternA/income-generator.git ~/.income-generator
+```
+
+Register the tool for global access:
+```
+echo "alias igm='(cd ~/.income-generator; sh start.sh)'" >> ~/.bashrc
+source ~/.bashrc
+
+# Unless you customise your shell to ZSH, it's mostly running bash.
+# Register the following instead if you use ZSH.
+
+echo "alias igm='(cd ~/.income-generator; sh start.sh)'" >> ~/.zshrc
+source ~/.zshrc
+```
+
+If all goes accordingly, you should be able to just run the tool:
 ```sh
 igm
 ```
 
+⚠️ Remember, you have to be in Linux to use this. Therefore, when you load the terminal you need to launch `wsl` first.
