@@ -28,6 +28,6 @@ For a safe setting, `LOW` profile is used to ensure that weak hardware resources
 
 For systems with plenty of RAM, you can go to a higher setting if you want to let the application use as many resources as possible without being killed and restarted due to resource limits. It's just an option available here.
 
-You can also check the resource used by the stack in docker with `docker stats`.
-
 The limits set are preserved until the settings are reset back to default or the configuration file is deleted.
+
+You can also check the resource used by the stack in docker with `docker stats`.
