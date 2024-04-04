@@ -36,5 +36,11 @@ Open the Docker Desktop UI and navigate to the settings ⚙️ panel.
 2. Uncheck `Open Docker Dashboard`
     - This will prevent the UI from loading up on startup.
 
-We don't need to interface with the UI at all. There's just no option currently to install just the CLI on it's own.
+We don't need to interface with the UI at all. There's no option currently to install the CLI independently. 
+
+Another thing to note. Closing and Quitting the Docker Desktop has two meanings:
+* Closing - The Docker Engine is still running, which means all the applications will still be live.
+* Quitting - The Docker Engine will completely shut down, which means all applications will cease operation. No income generating.
+
+Therefore, to keep the applications running ensure that if you do open the Docker Desktop, just close it and not terminate it. This includes the icon in the top menubar.
 
