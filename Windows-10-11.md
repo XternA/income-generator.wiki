@@ -15,7 +15,7 @@ Since Windows 10 May 2020 (2004) it is possible to install WSL2 (Windows Subsyst
 ```sh
 wsl --install
 ```
-This will configure and Install WSL2 with Ubuntu as the distro.
+This will configure and install WSL2 with Ubuntu as the distro.
 
 Once installed, just simply type:
 
