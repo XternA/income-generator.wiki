@@ -54,7 +54,7 @@ On Windows host, it is recommended to install Docker first before running the to
 This is to avoid having to port the scripts over to the Windows batch script as the tool is written in Shell. Since Docker, despite being installed within the Windows host directory, Docker Engine effectively uses the WSL subspace, which means we can technically run the tool in Linux, but on Windows.
 
 To install Docker Desktop (no CLI-only version). In the Windows Terminal type:
-```sh
+```batch
 winget install -e --id Docker.DockerDesktop
 ```
 Provided the later version of Windows 10 & 11 comes with [Winget](https://learn.microsoft.com/en-us/windows/package-manager/) (official package manager for Windows) pre-installed.
