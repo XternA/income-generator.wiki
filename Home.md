@@ -1,6 +1,6 @@
 This is the official wiki/documentation for Income Generator, an effortless passive income tool.
 
-> **Note:** *As with any Wiki, this documentation is a constant work-in-progress.*
+> **Note:** *As with any Wiki, this documentation is a constant work-in-progress. Do be sure to check back here once in a while for updated content.*
 
 ### About
 1. [About Income Generator](wiki/About-Income-Generator)
