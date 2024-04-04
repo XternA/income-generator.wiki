@@ -36,7 +36,14 @@ You will get a UI interface that is simple and easy to use.
 
 Be it setting up the credentials for the applications, installing Docker or managing the deployed applications, it can be done all within the tool. This makes it easy to deploy on multiple machines and easily manage it.
 
-### Configurations
+## First Time Use
+When the tool is run for the very first time, a configuration file `.env` will be created dynamically. Again if settings are reset back to default. The configuration will contain the hostname of the system shown on the UI. This will be used as the device name when registering as the alias.
+
+You will need to run the `Setup Configuration` option to set the credentials for each of the applications before running the `Install & Run Applications` option as they will be applied directly to the applications.
+
+All secrets are stored locally within the `.env` file.
+
+## Configurations
 For example, you can also register the accounts from the tool itself. It will direct you to the browser to register the account along with some tips that you are required to do to register the device onto the account.
 
 ```
