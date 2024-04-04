@@ -10,7 +10,7 @@ The tool runs a series of applications in a stack in a containerized environment
 * Your credentials, API keys etc used to load the applications are all stored locally within the tool folder in a `.env` file. This information is only available to you when you run the setup configuration to configure the applications. The file is dynamically generated when the tool runs and no file exists. It also doesn't get replaced when performing an update to the latest tool version.
 * All of the applications are run within a containerized docker environment called containers which is isolated from the host system, increasing security and privacy.
 
-## Some Apps Don't Work. Is This Normal?
+## Some Apps Arent Working. Is This Normal?
 Sometimes, some of the applications despite being deployed successfully and shown as running when viewing the status, it might not be running properly when we inspect the logs.
 
 Unless it's unsupported on your device due to hardware constraints, usually we'd have to wait for a new version to be pushed out and there's not much we can do unless we tamper with the application and build a new image ourselves. 
