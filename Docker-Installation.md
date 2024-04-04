@@ -2,6 +2,8 @@ The stack utilizes containerization technologies such as Docker to run applicati
 
 Docker doesn't need to be pre-installed as the tool is capable of installing Docker. Though if it is already installed then the process becomes much easier.
 
+This won't be the case for Windows hosts. Refer to the [Windows](wiki/Docker-Installation#windows) section.
+
 ## Linux/macOS
 
 When using the tool, from the main menu, select for `Install/Uninstall Docker` option which will present the following sub-menu.
@@ -19,7 +21,7 @@ Select an option (1-2):
 Choosing either option will install or uninstall docker completely from the host system. If Docker is already installed then nothing happens.
 
 ## macOS (Darwin)
-Installing docker directly via the tool on macOS is also fully supported. The tool uses the [Homebrew](https://brew.sh) package manager to automate this process, similar to Linux distro Ubunutu's `apt` package manager. This will be pre-installed when the tool starts for the first time and the binary isn't found on the system.
+Installing Docker directly via the tool on macOS is also fully supported. The tool uses the [Homebrew](https://brew.sh) package manager to automate this process, similar to Linux distro Ubunutu's `apt` package manager. This will be pre-installed when the tool starts for the first time and the binary isn't found on the system.
 
 Unlike Linux where the Docker-CLI is installed. On macOS, there is no option to install just the CLI version but Docker Desktop is installed instead which includes the underlying CLI and Docker Engine.
 
@@ -36,11 +38,40 @@ Open the Docker Desktop UI and navigate to the settings ⚙️ panel.
 2. Uncheck `Open Docker Dashboard`
     - This will prevent the UI from loading up on startup.
 
-We don't need to interface with the UI at all. There's no option currently to install the CLI independently. 
+We don't need to interface with the UI at all. There's no option currently to install the CLI independently.
 
 Another thing to note. Closing and Quitting the Docker Desktop has two meanings:
 * Closing - The Docker Engine is still running, which means all the applications will still be live.
 * Quitting - The Docker Engine will completely shut down, which means all applications will cease operation. No income generating.
 
-Therefore, to keep the applications running ensure that if you do open the Docker Desktop, just close it and not terminate it. This includes the icon in the top menubar.
+Therefore, to keep the applications running ensure that if you do open the Docker Desktop, just close it and not terminate it. This includes the Docker 🐋 icon in the top menubar.
 
+## Windows
+⚠️ Refer to the **[Windows prerequisite](wiki/Windows-10-&-11)** guide on things to setup before proceeding here.
+
+On Windows host, it is recommended to install Docker first before running the tool. There is no option to 
+
+This is to avoid having to port the scripts over to the Windows batch script as the tool is written in Shell. Since Docker, despite being installed within the Windows host directory, Docker Engine effectively uses the WSL subspace, which means we can technically run the tool in Linux, but on Windows.
+
+To install Docker Desktop (no CLI-only version). In the Windows Terminal type:
+```sh
+winget install -e --id Docker.DockerDesktop
+```
+Provided the later version of Windows 10 & 11 comes with [Winget](https://learn.microsoft.com/en-us/windows/package-manager/) (official package manager for Windows) pre-installed.
+
+Once installed, launch Docker Desktop in order to start the Docker Engine. Agree to the terms and go through the process. An account is not required and can be skipped.
+
+Containerized applcations will not run if the Docker Engine isn't running, so we need to ensure that it is started automatically on every system startup.
+
+Open the Docker Desktop UI and navigate to the settings ⚙️ panel.
+
+<img src="https://github.com/XternA/income-generator/assets/9136075/a4628f59-3365-4370-be45-4badfabb6545" width=80% height=80%>
+
+1. Check `Start Docker Desktop`
+    - This will start the Docker Engine on host system startup.
+2. Uncheck `Open Docker Dashboard`
+    - This will prevent the UI from loading up on startup.
+
+We don't need to interface with the UI at all. There's no option currently to install the CLI independently.
+
+Make sure not to terminate the Docker 🐋 icon in the taskbar as this allows the Docker Engine to stay running. Closing the UI is fine, just don't quit.
