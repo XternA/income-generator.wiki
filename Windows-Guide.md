@@ -14,25 +14,25 @@ Since Windows 10 May 2020 (2004) it is possible to install WSL2 (Windows Subsyst
 
 First, we'll need to set up the Windows Subsystem for Linux. To do this, open the command line as administrator. Run these commands to install WSL:
 
-```
+```batch
 dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
 dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
 ```
 
 After the operation finishes, restart Windows. Then, open the command line as administrator, and run this command:
-```
+```batch
 wsl --set-default-version 2
 ```
 
 Now on the command line type:
-```sh
+```batch
 wsl --install
 ```
 This will configure and install WSL2 with Ubuntu as the distro.
 
 Once installed, just simply type:
 
-```sh
+```batch
 wsl
 ```
 This will switch from the Windows terminal to the Linux shell terminal. Now you're basically in Linux.
