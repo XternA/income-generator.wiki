@@ -11,7 +11,11 @@ The tool runs a series of applications in a stack in a containerized environment
 * All of the applications are run within a containerized docker environment called containers which is isolated from the host system, increasing security and privacy.
 
 ## Some Apps Don't Work. Is This Normal?
-Sometimes, some of the applications despite being deployed successfully and shown as running when viewing the status, it might not be running properly when we inspect the logs. Unless it's unsupported on your device due to hardware constraints, usually we'd have to wait for a new version to be pushed out and there's not much we can do unless we tamper with the application and build a new image ourselves. As long as the stack is running fine, eventually when a new image is available from Docker Hub, the tool stack will automatically fetch the new image and apply the update changes. 
+Sometimes, some of the applications despite being deployed successfully and shown as running when viewing the status, it might not be running properly when we inspect the logs.
+
+Unless it's unsupported on your device due to hardware constraints, usually we'd have to wait for a new version to be pushed out and there's not much we can do unless we tamper with the application and build a new image ourselves. 
+
+As long as the stack is running fine, eventually when a new image is available from Docker Hub, the tool stack will automatically fetch the new image and apply the update changes. Just give it some time.
 
 ## Why You Don't Support Proxies?
 Yes, technically you can use proxies to increase the potential income revenues as the stack deployed under a proxy is technically treated as a separate IP location, and there are versions out that support proxies. However, I don't recommend that.
