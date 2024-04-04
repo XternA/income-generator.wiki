@@ -25,3 +25,5 @@ Select an option (1-5):
 The goal is to use as little resources as possible and these applications generally don't take up too much resources. However, do keep in mind that since it's running a stack with multiple applications then of course the overall resource will be much higher than only one or two applications alone.
 
 For a safe setting, `LOW` profile is used to ensure that weak hardware resources are set with a limit not too low. The recommendation is to start here and slowly dial the resource down to `MIN` or `BASE` eventually. Though in typical use cases `MIN` and `BASE` work fine without issue on a Raspberry Pi 4 (4GB RAM) for instance.
+
+The limits set are preserved until the settings are reset back to default or the configuration file is deleted.
