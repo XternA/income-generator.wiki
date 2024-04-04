@@ -47,7 +47,7 @@ Another thing to note. Closing and Quitting the Docker Desktop has two meanings:
 Therefore, to keep the applications running ensure that if you do open the Docker Desktop, just close it and not terminate it. This includes the Docker 🐋 icon in the top menubar.
 
 ## Windows
-⚠️ Refer to the **[Windows prerequisite](wiki/Windows-10-&-11)** guide on things to setup before proceeding here.
+⚠️ Refer to the **[Windows prerequisite](Windows-10-&-11)** guide on things to setup before proceeding here.
 
 On Windows host, it is recommended to install Docker first before running the tool. There is no support for installing from within the tool.
 
