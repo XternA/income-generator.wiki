@@ -3,7 +3,7 @@ The tool runs a series of applications in a stack in a containerized environment
 
 ## What Information Is Required?
 * The only information that is required for registration is usually just the email and password.
-* When configuring the email, password or API keys are required. This is stored and configured locally.
+* When configuring, the email, password or API keys are required. This is stored and configured locally.
 * For payout withdrawal, the required information can be of your choice depending on the platform's supported withdrawal method. This is usually PayPal, WebMoney, Payeer, and Cryptocurrencies.
 
 ## Is It Safe?
