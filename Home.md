@@ -9,8 +9,11 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 ### Prerequisites & Installations
 1. [Prerequisites](wiki/Prerequisites)
 2. [Docker Installation](wiki/Docker-Installation)
-3. [How to update tool](wiki/How-To-Update)
-4. [Dependencies](wiki/Dependencies)
+3. [Dependencies](wiki/Dependencies)
+
+#### Getting Started
+1. [Using The Tool](wiki/Using-The-Tool)
+2. [How to update tool](wiki/How-To-Update)
 
 ### Reference
 1. [FAQ](wiki/FAQ)
