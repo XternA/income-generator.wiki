@@ -10,8 +10,15 @@ The tool runs a series of applications in a stack in a containerized environment
 * Your credentials, API keys etc used to load the applications are all stored locally within the tool folder in a `.env` file. This information is only available to you when you run the setup configuration to configure the applications. The file is dynamically generated when the tool runs and no file exists. It also doesn't get replaced when performing an update to the latest tool version.
 * All of the applications are run within a containerized docker environment called containers which is isolated from the host system, increasing security and privacy.
 
+## How Much Resource Does It Use?
+Resource used are typically minimal both in terms of hardware usage (CPU, RAM, Disk space) and in terms of internet bandwidth. With testing on a Raspberry Pi 4 and Cloud Server, the start-up phase will spike up as everything is starting, but the CPU is negligible after the start-up phase.
+
+RAM resource usage has always remained below 500MB and if the usage exceeds the limits set, the application is automatically restarted ensuring a clean state. This is all managed by Docker.
+
+Network usage isn't continuous but sporadic as the applications are only pinged when required, therefore never exceeding 1 Mbps bandwidth.
+
 ## Some Apps Arent Working. Is This Normal?
-Sometimes, some of the applications despite being deployed successfully and shown as running when viewing the status, it might not be running properly when we inspect the logs.
+Sometimes, some of the applications despite being deployed successfully and shown as running when viewing the status, might not be running properly when we inspect the logs.
 
 Unless it's unsupported on your device due to hardware constraints, usually we'd have to wait for a new version to be pushed out and there's not much we can do unless we tamper with the application and build a new image ourselves. 
 
