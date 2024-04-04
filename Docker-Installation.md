@@ -2,7 +2,7 @@ The stack utilizes containerization technologies such as Docker to run applicati
 
 Docker doesn't need to be pre-installed as the tool is capable of installing Docker. Though if it is already installed then the process becomes much easier.
 
-This won't be the case for Windows hosts. Refer to the [Windows](wiki/Docker-Installation###windows) section.
+This won't be the case for Windows hosts. Refer to the [Windows](wiki/Docker-Installation#windows) section.
 
 ## Linux/macOS
 
