@@ -10,7 +10,7 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 1. [Prerequisites](wiki/Prerequisites)
 2. [Docker Installation](wiki/Docker-Installation)
 3. [Dependencies](wiki/Dependencies)
-4. [Windows Users](wiki/Windows-10-&-11)
+4. [Windows Users](wiki/Windows-Host)
 
 ### Getting Started
 1. [Using the Tool](wiki/Using-The-Tool)
