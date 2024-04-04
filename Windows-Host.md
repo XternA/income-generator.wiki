@@ -26,7 +26,6 @@ source ~/.bashrc
 
 # Unless you customise your shell to ZSH, it's mostly running bash.
 # Register the following instead if you use ZSH.
-
 echo "alias igm='(cd ~/.income-generator; sh start.sh)'" >> ~/.zshrc
 source ~/.zshrc
 ```
