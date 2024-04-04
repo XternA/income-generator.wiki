@@ -49,7 +49,7 @@ Therefore, to keep the applications running ensure that if you do open the Docke
 ## Windows
 ⚠️ Refer to the **[Windows prerequisite](wiki/Windows-10-&-11)** guide on things to setup before proceeding here.
 
-On Windows host, it is recommended to install Docker first before running the tool. There is no option to 
+On Windows host, it is recommended to install Docker first before running the tool. There is no support for installing from within the tool.
 
 This is to avoid having to port the scripts over to the Windows batch script as the tool is written in Shell. Since Docker, despite being installed within the Windows host directory, Docker Engine effectively uses the WSL subspace, which means we can technically run the tool in Linux, but on Windows.
 
@@ -59,9 +59,9 @@ winget install -e --id Docker.DockerDesktop
 ```
 Provided the later version of Windows 10 & 11 comes with [Winget](https://learn.microsoft.com/en-us/windows/package-manager/) (official package manager for Windows) pre-installed.
 
-Once installed, launch Docker Desktop in order to start the Docker Engine. Agree to the terms and go through the process. An account is not required and can be skipped.
+Once installed, launch the Docker Desktop to start the Docker Engine. Agree to the terms and go through the process. An account is not required and can be skipped.
 
-Containerized applcations will not run if the Docker Engine isn't running, so we need to ensure that it is started automatically on every system startup.
+Containerized applications will not run if the Docker Engine isn't running, so we need to ensure that it is started automatically on every system startup.
 
 Open the Docker Desktop UI and navigate to the settings ⚙️ panel.
 
