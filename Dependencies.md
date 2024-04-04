@@ -1,4 +1,4 @@
-The following set of dependencies is used to bring you this all-in-one tool.
+The following set of dependencies is used for the tool to function.
 
 The dependencies are auto-installed when the tool is launched and the dependencies are not found and only installed as per when required.
 
