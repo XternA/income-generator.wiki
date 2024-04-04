@@ -13,6 +13,7 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 
 ### Getting Started
 1. [Using the Tool](wiki/Using-The-Tool)
+2. [Changing Resource Limits](wiki/Resource-Limits)
 2. [How to Update the Tool](wiki/How-To-Update)
 
 ### Reference
