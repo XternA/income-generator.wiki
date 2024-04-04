@@ -12,6 +12,15 @@ Virtualization is needed to allow Docker to run on top as a hypervisor as it's e
 ## Windows Subsystem For Linux (WSL)
 Since Windows 10 May 2020 (2004) it is possible to install WSL2 (Windows Subsystem For Linux) with just a single command and no hassle.
 
+Before that, we need to ensure that the feature is turned on. In the Windows search, type and look for `Turn Windows features on or off`.
+
+A window will show and ensure the following feature is checked.
+
+<img src="https://github.com/XternA/income-generator/assets/9136075/43c57d0e-28c1-404a-bf20-bc93c48f948b" width=60% height=60%>
+
+Reboot the system for the feature to be enabled.
+
+Now load the Command Prompt and type:
 ```sh
 wsl --install
 ```
