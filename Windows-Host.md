@@ -11,7 +11,7 @@ wsl
 You will now be in Linux userspace.
 
 Then run these commands:
-```
+```sh
 # Change to the home directory
 cd ~/
 
@@ -20,7 +20,7 @@ git clone --depth=1 https://github.com/XternA/income-generator.git ~/.income-gen
 ```
 
 Register the tool for global access:
-```
+```sh
 echo "alias igm='(cd ~/.income-generator; sh start.sh)'" >> ~/.bashrc
 source ~/.bashrc
 
