@@ -16,7 +16,7 @@ Before that, we need to ensure that the feature is turned on. In the Windows sea
 
 A window will show and ensure the following feature is checked.
 
-<img src="https://github.com/XternA/income-generator/assets/9136075/43c57d0e-28c1-404a-bf20-bc93c48f948b" width=60% height=60%>
+<img src="https://github.com/XternA/income-generator/assets/9136075/43c57d0e-28c1-404a-bf20-bc93c48f948b" width=40% height=40%>
 
 Reboot the system for the feature to be enabled.
 
