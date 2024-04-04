@@ -13,7 +13,7 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 
 #### Getting Started
 1. [Using the Tool](wiki/Using-The-Tool)
-2. [How to update tool](wiki/How-To-Update)
+2. [How to Update the Tool](wiki/How-To-Update)
 
 ### Reference
 1. [FAQ](wiki/FAQ)
