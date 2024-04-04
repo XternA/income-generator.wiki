@@ -26,4 +26,8 @@ The goal is to use as little resources as possible and these applications genera
 
 For a safe setting, `LOW` profile is used to ensure that weak hardware resources are set with a limit not too low. The recommendation is to start here and slowly dial the resource down to `MIN` or `BASE` eventually. Though in typical use cases `MIN` and `BASE` work fine without issue on a Raspberry Pi 4 (4GB RAM) for instance.
 
+For systems with plenty of RAM, you can go to a higher setting if you want to let the application use as many resources as possible without being killed and restarted due to resource limits. It's just an option available here.
+
+You can also check the resource used by the stack in docker with `docker stats`.
+
 The limits set are preserved until the settings are reset back to default or the configuration file is deleted.
