@@ -4,7 +4,7 @@ As the tool is primarily written for Linux based as well as Docker in Windows al
 
 Windows users can directly benefit from running a full-fledged Linux environment from within Windows.
 
-Provided you've gone through the [prerequisites](Windows-Guide) with WSL available and [Docker installation](Docker-Installation) completed, load the [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?rtc=1&hl=en-gb&gl=GB), type and run:
+Provided you've gone through the [prerequisites](Windows-Guide) with WSL available and [Docker installation](Docker-Installation) completed, load the command line, type and run:
 ```sh
 wsl
 ```
