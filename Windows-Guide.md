@@ -40,8 +40,8 @@ This will switch from the Windows terminal to the Linux shell terminal. Now you'
 Configure your username and password.
 
 ## Docker Installation
-Unlike Linux and macOS. Docker will need to be pre-installed first before using the tool. This is to make things easier to work with later on. Despite WSL on Windows being a full-fledged Linux distribution, it does differ slightly. Even though the image used is Ubuntu, it won't be possible to install Docker from Ubuntu using the `apt`. It will need to resort to Windows space and use `Winget`.
+The tool is capable of installing Docker directly as it utilises the Windows Package Manager `Winget`.
 
-Another point is that we can run the tool entirely in the Linux subsystem instead of running a Windows script and then changing it to Linux space. This also means not needing to port the tool to Windows instructions as everything underlying is running on Linux either way.
+Despite WSL on Windows being a full-fledged Linux distribution, it does differ slightly. Even though the image used is Ubuntu, it won't be possible to install Docker from Ubuntu using the `apt`. It will need to resort to Windows space and use `Winget`.
 
-Refer to the [Docker Installation](Docker-Installation#windows) guide section for Windows to install Docker.
+Refer to the [Docker Installation](Docker-Installation#windows) guide section for Windows to install Docker manually.
