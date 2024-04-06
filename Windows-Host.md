@@ -18,3 +18,5 @@ From now on, you can run the tool without admin. Just type in the command line:
 ```
 igm
 ```
+
+After the initial setup and first run. Whether you are executing the tool from the Windows command line or in the WSL Linux subsystem's terminal, you can run the tool anywhere with `igm`. It's not required to switch to-or-from Windows/Linux shell.
