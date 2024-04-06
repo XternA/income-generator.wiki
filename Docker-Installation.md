@@ -1,4 +1,4 @@
->Note: *This section can be used as a reference guide (but recommended reading through) as the tool is capable of installing Docker provided the necessary dependencies are available.*
+>**Note:** *This section can be used as a reference guide (but recommended reading through) as the tool is capable of installing Docker provided the necessary dependencies are available.*
 
 The stack utilizes containerization technologies such as Docker to run applications in a virtualized and isolated environment from the host.
 
