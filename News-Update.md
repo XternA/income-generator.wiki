@@ -1,0 +1,1 @@
+* The latest release update supports Windows integration.
