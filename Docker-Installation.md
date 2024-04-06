@@ -1,3 +1,5 @@
+>Note: This section can be used as a reference guide as the tool is capable of installing Docker provided the necessary dependencies are available.
+
 The stack utilizes containerization technologies such as Docker to run applications in a virtualized and isolated environment from the host.
 
 Docker doesn't need to be pre-installed as the tool is capable of installing Docker. Though if it is already installed then the process becomes much easier.
