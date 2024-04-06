@@ -20,3 +20,6 @@ igm
 ```
 
 After the initial setup and first run. Whether you are executing the tool from the Windows command line or in the WSL Linux subsystem's terminal, you can run the tool anywhere with `igm`. It's not required to switch to-or-from Windows/Linux shell.
+
+### Daemon (Docker Engine)
+You must ensure that the Docker engine daemon is running at all times, or started before interacting with the tool, this is also required as the containerized applications depend on the Docker Engine.
