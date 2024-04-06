@@ -4,35 +4,17 @@ As the tool is primarily written for Linux based as well as Docker in Windows al
 
 Windows users can directly benefit from running a full-fledged Linux environment from within Windows.
 
-Provided you've gone through the [prerequisites](Windows-Guide) with WSL available and [Docker installation](Docker-Installation) completed, load the command line, type and run:
-```sh
-wsl
+Provided you've gone through the [prerequisites](Windows-Guide) with WSL available.
+
+Open the command line (Run as administrator - Only needs to be done just this once), then run the following:
+```batch
+curl -o C:\Windows\igm.bat -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
 ```
-You will now be in Linux userspace.
+This will get the initialiser script and configure everything including getting the tool. This script will essentially be registered as the alias `igm` for global accessibility. Since it's placed in `C:\Windows` dir. it's already recognised without needing to define environment variable.
 
-Then run these commands:
-```sh
-# Change to the home directory
-cd ~/
+Everything will be running in the WSL environment. The tool is located in the home directory `~/` of the Linux structure.
 
-# Clone the repository
-git clone --depth=1 https://github.com/XternA/income-generator.git ~/.income-generator
+From now on, you can run the tool without admin. Just type in the command line:
 ```
-
-Register the tool for global access:
-```sh
-echo "alias igm='(cd ~/.income-generator; sh start.sh)'" >> ~/.bashrc
-source ~/.bashrc
-
-# Unless you customise your shell to ZSH, it's mostly running bash.
-# Register the following instead if you use ZSH.
-echo "alias igm='(cd ~/.income-generator; sh start.sh)'" >> ~/.zshrc
-source ~/.zshrc
-```
-
-If all goes accordingly, you should be able to just run the tool:
-```sh
 igm
 ```
-
-⚠️ Remember, you have to be in Linux to use this. Therefore, when you load the terminal you need to launch `wsl` first.
