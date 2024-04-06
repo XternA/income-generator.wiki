@@ -4,7 +4,7 @@ The stack utilizes containerization technologies such as Docker to run applicati
 
 Docker doesn't need to be pre-installed as the tool is capable of installing Docker. Though if it is already installed then the process becomes much easier.
 
-For ARM architecture machines, refer to [emulation layer](../../wiki/Prerequisites#arm-devices) to set up support for running x86_64 containers.
+For ARM architecture machines, refer to [emulation layer](Prerequisites#arm-devices) to set up support for running x86_64 containers.
 
 ## Linux/macOS
 
