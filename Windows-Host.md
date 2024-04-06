@@ -1,3 +1,5 @@
+## General Guidance
+
 Windows users can use the tool under WSL (Windows Subsystem For Linux). Make sure it's under WSL2 for better compatibility.
 
 As the tool is primarily written for Linux based as well as Docker in Windows also runs the underlying technology in the Linux subsystem. There is no need to rewrite or port the tool over to the Windows shell.
@@ -21,5 +23,5 @@ igm
 
 After the initial setup and first run. Whether you are executing the tool from the Windows command line or in the WSL Linux subsystem's terminal, you can run the tool anywhere with `igm`. It's not required to switch to-or-from Windows/Linux shell.
 
-### Daemon (Docker Engine)
+## Daemon (Docker Engine)
 You must ensure that the Docker engine daemon is running at all times, or started before interacting with the tool, this is also required as the containerized applications depend on the Docker Engine.
