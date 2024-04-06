@@ -20,3 +20,4 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 
 ### Reference
 1. [FAQ](wiki/FAQ)
+2. [News Update](wiki/News-Update)
