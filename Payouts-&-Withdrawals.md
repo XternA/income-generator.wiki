@@ -15,7 +15,9 @@ In other options where manual withdraws are required, you will simply choose the
 <img src="https://github.com/XternA/income-generator/assets/9136075/02170e3c-f868-4313-b2d1-389a02f3bb49" width=40% height=40%>
 
 
----
+### Payment History
 Payment history is also shown on the payment history page. This is one way to check the status of the withdrawal.
 
 <img src="https://github.com/XternA/income-generator/assets/9136075/9c66d93d-743c-4e75-8114-b214c3a07ed3" width=60% height=60%>
+
+<img src="https://github.com/XternA/income-generator/assets/9136075/4fc074d7-fca4-44d6-b512-663f6fbb6e0b" width=40% height=40%>
