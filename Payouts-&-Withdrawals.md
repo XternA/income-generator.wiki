@@ -1,6 +1,6 @@
-Withdraws are done directly on the website page of the application. If the application's page supports auto payout, then once the threshold reaches, it will auto payout within 24-48 hours.
+Withdraws are done directly on the website page of the application. If the application's page supports auto payout, then once the threshold reaches, it will auto payout within 24-48 hours. You only need to provide the details for the auto-payout.
 
-The withdrawal method typically includes popular options like PayPal, Skrill, Cryptocurrencies etc. depending on the vendor.\
+The withdrawal method typically includes popular options like PayPal, Skrill, Cryptocurrencies etc. depending on the vendor.
 
 ---
 ### Types of Payouts
