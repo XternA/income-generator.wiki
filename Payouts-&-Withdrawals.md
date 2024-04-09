@@ -30,5 +30,5 @@ A few popular options include:
 - [Trust Wallet](https://trustwallet.com)
 - [MetaMask](https://metamask.io/)
 - [Exodus](https://uk.exodus.com/)
-- [Ledger Nano X](https://shop.ledger.com/pages/ledger-nano-x)
+- [Ledger](https://www.ledger.com)
 - [Trezor](https://trezor.io)
