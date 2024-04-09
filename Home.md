@@ -18,6 +18,9 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 3. [How to Update the Tool](wiki/How-To-Update)
 4. [Checking Logs](wiki/Checking-Logs)
 
+### Usefulness
+1. [Keys & IDs](wiki/Keys-&-IDs)
+
 ### Reference
 1. [FAQ](wiki/FAQ)
 2. [News Update](wiki/News-Update)
