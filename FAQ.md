@@ -2,7 +2,9 @@
 The tool runs a series of applications in a stack in a containerized environment isolated from the host to generate passive income. By essentially selling your internet bandwidth which you have already paid and never utilised 100%, it can be monetized to earn back some of the expenses.
 
 ## What's The Purpose Of This Project?
-The goal and intention is to monetise resources that we rely on daily and turn into a form of passive income source, with little to no effort. Additionally for anyone looking for that little extra boost, without needing any form of initial investment.
+The goal and intention is to monetise resources that we rely on daily and turn into a form of passive income source, with little to no effort. Additionally for anyone looking for that little extra boost, without needing any form of initial investment. 
+
+I run it myself hence the idea. To build myself an extra income source.
 
 ## What Information Is Required?
 * The only information that is required for registration is usually just the email and password.
