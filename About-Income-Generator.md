@@ -9,11 +9,11 @@ Some of the benefits of utilising this tool compared to running the applications
 * It's multiplatform, which means it can be run on containerised engines such as Docker and Podman.
 * Auto update, means no longer required to manually update the application binaries individually.
 * All applications are managed and deployed in one place.
-* Resource limit are applied so that the least amount of resource
+* Resource limits are applied so that the least amount of resource used.
 
-Then end goal is to achieve passive income effortlessly without needing to managing individual apps whilst having global access to the tool at all time.
+The end goal is to create another passive income source effortlessly without needing to manage individual apps whilst having global access to the tool at all times.
 
 ## About Unused Internet Bandwidth
-All of the applications within the stack will use a very small percentage of your internet bandwidth to perform data research such as, Price Comparison, Web Scraping, Brand Protection, Ad Verification, QA Testing etc.
+All of the applications within the stack will use a very small percentage of your internet bandwidth to perform data research such as Price Comparison, Web Scraping, Brand Protection, Ad Verification, QA Testing etc.
 
-Your utilised bandwidth is then paid back to your for the amount of data that has been collected. The data collected are conducted by customers that have been verified and vetted.
+Your utilised bandwidth is then paid back to you for the amount of data that has been collected. The data collected are conducted by customers that have been verified and vetted.
