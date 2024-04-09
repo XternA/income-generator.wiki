@@ -21,3 +21,14 @@ Payment history is also shown on the payment history page. This is one way to ch
 <img src="https://github.com/XternA/income-generator/assets/9136075/9c66d93d-743c-4e75-8114-b214c3a07ed3" width=65% height=65%>
 
 <img src="https://github.com/XternA/income-generator/assets/9136075/4fc074d7-fca4-44d6-b512-663f6fbb6e0b" width=50% height=50%>
+
+### Cryptocurrency
+Crypto options will require you to provide a wallet address of a wallet you own. Depending on the coin or token, you may need different wallets if your intended wallet doesn't support the type of cryptocurrencies.
+
+A few popular options include:
+- [Nexo](https://nexo.com)
+- [Trust Wallet](https://trustwallet.com)
+- [MetaMask](https://metamask.io/)
+- [Exodus](https://uk.exodus.com/)
+- [Ledger Nano X](https://shop.ledger.com/pages/ledger-nano-x)
+- [Trezor](https://trezor.io)
