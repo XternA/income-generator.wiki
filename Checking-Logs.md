@@ -12,10 +12,10 @@ repocket       repocket/repocket               "/bin/sh -c 'node di…"   repock
 
 If the result is the latter then obviously we can check the log files of the individual apps.
 
-For instance, to check the logs of individual apps, first, find out the name of the application, identified by the name column. Then without using the tool run the following command from the command line:
+For instance, to check the logs of individual apps, first, find out the name of the application (aka app ID), identified by the name column. Then without using the tool run the following command from the command line:
 
-```sh
-docker logs <name_of_app>
+```markdown
+docker logs <name-of-application>
 ```
 This will let you inspect the logs for the target application.
 
