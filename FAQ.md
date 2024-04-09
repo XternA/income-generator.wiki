@@ -1,5 +1,8 @@
-## How Does it Work?
+## How Does It Work?
 The tool runs a series of applications in a stack in a containerized environment isolated from the host to generate passive income. By essentially selling your internet bandwidth which you have already paid and never utilised 100%, it can be monetized to earn back some of the expenses.
+
+## What's The Purpose Of This Project?
+The goal and intention is to monetise resources that we rely on daily and turn into a form of passive income source, with little to no effort. Additionally for anyone looking for that little extra boost, without needing any form of initial investment.
 
 ## What Information Is Required?
 * The only information that is required for registration is usually just the email and password.
@@ -17,7 +20,7 @@ RAM resource usage has always remained below 500MB and if the usage exceeds the 
 
 Network usage isn't continuous but sporadic as the applications are only pinged when required, therefore never exceeding 1 Mbps bandwidth.
 
-## What's the Monthly Income?
+## What's The Monthly Income?
 This will vary based on multiple factors:
 * The type of IP address used and the region.
 * The number of devices/IP addresses.
