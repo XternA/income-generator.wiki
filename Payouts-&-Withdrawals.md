@@ -3,7 +3,7 @@ Withdraws are done directly on the website page of the application. If the appli
 The withdrawal method typically includes popular options like PayPal, Skrill, Cryptocurrencies etc. depending on the vendor.\
 
 ---
-
+### Types of Payouts
 Payout method usually just requires registering the email, wallet address etc. on the app's payout section so it knows what account to pay into.
 For auto-payouts, they will just happen automatically.
 
