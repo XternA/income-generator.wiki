@@ -32,5 +32,5 @@ The limits set are preserved until the settings are reset back to default or the
 
 You can also check the resource used by the stack in docker with `docker stats`.
 
-## Resource Limit Error
+### Resource Limit Error
 Refer to [Enabling CGroups](Enabling-CGroups) section if there are issues with the resource limits not applying.
