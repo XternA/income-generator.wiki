@@ -22,6 +22,9 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 1. [Keys & IDs](wiki/Keys-&-IDs)
 2. [Payouts & Withdrawals](wiki/Payouts-&-Withdrawals)
 
+### Troubleshoot
+1. [Resource Limits - Enabling CGroups](wiki/Enabling-CGroups)
+
 ### Reference
 1. [FAQ](wiki/FAQ)
 2. [News Update](wiki/News-Update)
