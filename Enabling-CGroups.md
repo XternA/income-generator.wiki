@@ -2,7 +2,7 @@ If there's an issue applying the resource limits when installing the application
 
 >cgroups (abbreviated from control groups) is a [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel) feature that limits, accounts for, and isolates the [resource usage](https://en.wikipedia.org/wiki/Resource_(computer_science)) (CPU, memory, disk I/O, etc.[[1]](https://en.wikipedia.org/wiki/Cgroups#cite_note-1)) of a collection of [processes](https://en.wikipedia.org/wiki/Process_(computing)).
 
-You would expect to see the following warning when installing applications.
+You would expect to see the following warning ⚠️ when installing applications.
 ```markdown
 Income Generator Application Manager
 ----------------------------------------
@@ -19,6 +19,8 @@ Installing only applications supporting VPS/Hosting...
  
 Press Enter to continue...
 ```
+
+Applications will still function and run but the resource limit constraints won't be applied.
 
 ## Raspberry Pi
 To enable `cgroup` on Rasberry Pi, it is required to modify the `cmdline.txt` boot file to automount and enable the feature.
