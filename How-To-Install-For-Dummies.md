@@ -6,7 +6,7 @@ This guide is for the non-technicals who find it difficult to download and insta
 
 Open the `Start Menu` then type in the search bar for `command prompt`.
 
-<img src="https://github.com/XternA/income-generator/assets/9136075/e8338695-3c89-4049-a9e7-325883438036" width=55% lenght=55%>
+<img src="https://github.com/XternA/income-generator/assets/9136075/e8338695-3c89-4049-a9e7-325883438036" width=60% lenght=60%>
 
 Right-click and select `Run as administrator`. A window should pop up.
 
