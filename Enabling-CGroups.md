@@ -37,4 +37,4 @@ cgroup_enable=memory swapaccount=1 cgroup_memory=1 cgroup_enable=cpuset
 ```
 ⚠️ Do not add it onto a new line. Just append after existing entries followed a space separator.
 
-Reboot the Raspberry Pi and the `cgroup` feature should be enabled. Reploy the applications again for the changes to take place.
+Reboot the Raspberry Pi and the `cgroup` feature should be enabled. Redeploy the applications again for the changes to take place.
