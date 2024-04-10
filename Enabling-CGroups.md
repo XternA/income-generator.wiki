@@ -26,7 +26,11 @@ To enable `cgroup` on Rasberry Pi, it is required to modify the `cmdline.txt` bo
 ```sh
 sudo nano /boot/firmware/cmdline.txt`
 ```
-And append the following at the end of the file. 
+And append the following three entries to the file. 
+
+1. cgroup_enable=cpuset
+2. cgroup_enable=memory
+3. cgroup_memory=1
 
 ```sh
 cgroup_enable=memory swapaccount=1 cgroup_memory=1 cgroup_enable=cpuset
