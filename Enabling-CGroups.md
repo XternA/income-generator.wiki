@@ -43,4 +43,5 @@ Reboot the Raspberry Pi and the `cgroup` feature should be enabled. Redeploy the
 
 ## Linux
 As each Linux distribution is different from each others and the way the filesystem is configured, it's going to be hard to cover it all here.
+
 Therefore you should google **"How to enable cgroup"** for your distribution and follow the steps to enable it.
