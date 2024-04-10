@@ -10,9 +10,9 @@ Provided you've gone through the [prerequisites](Windows-Guide) with WSL availab
 
 Open the command line (Run as administrator - Required just during this process), then run the following:
 ```batch
-curl -o C:\Windows\igm.bat -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
+curl -o %windir%\igm.bat -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
 ```
-This will get the initialiser script and configure everything including getting the tool. This script will essentially be registered as the alias `igm` for global accessibility. Since it's placed in `C:\Windows` dir. (hence required elevated rights) it's already recognised without needing to define environment variables.
+This will get the initialiser script and configure everything including getting the tool. This script will essentially be registered as the alias `igm` for global accessibility. It will be placed in your relevant Windows system folder usually `C:\Windows` dir. (hence required elevated rights) it's already recognised without needing to define environment variables.
 
 Everything will be running in the WSL environment. The tool is located in the home directory `~/` of the Linux structure.
 
