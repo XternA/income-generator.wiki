@@ -1,7 +1,7 @@
 ### Check here for the latest updates:
 
 #### 2024-04-11
-* Windows bootstrap script has been improved to auto-install git.
+* Windows bootstrap script `start.bat` has been improved to auto-install git.
 * Added sub-menu options to `Setup Configuration`. Now able to view and edit the `.env` config file from the tool.
 
 #### 2024-04-06
