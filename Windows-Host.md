@@ -27,3 +27,10 @@ After the initial setup and first run. Whether you are executing the tool from t
 You must ensure that the Docker engine daemon is running at all times, or started before interacting with the tool, this is also required as the containerized applications depend on the Docker Engine.
 
 Refer to the [Docker Installation](Docker-Installation#windows) guide.
+
+## Update The Windows Bootstrap Script
+To get the latest updates to the Windows bootstrap script, open the command line (as administrator) and re-run the command to download and overwrite the old script:
+```batch
+curl -o C:\Windows\igm.bat -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
+```
+The bootstrap script is now the latest. This doesn't affect the underlying tool script at all.
