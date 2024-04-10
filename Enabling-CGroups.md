@@ -3,7 +3,7 @@ If there's an issue applying the resource limits when installing the application
 >cgroups (abbreviated from control groups) is a [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel) feature that limits, accounts for, and isolates the [resource usage](https://en.wikipedia.org/wiki/Resource_(computer_science)) (CPU, memory, disk I/O, etc.[[1]](https://en.wikipedia.org/wiki/Cgroups#cite_note-1)) of a collection of [processes](https://en.wikipedia.org/wiki/Process_(computing)).
 
 You would expect to see the following warning when installing applications.
-```
+```markdown
 Income Generator Application Manager
 ----------------------------------------
 
@@ -23,12 +23,12 @@ Press Enter to continue...
 ## Raspberry Pi
 To enable `cgroup` on Rasberry Pi, it is required to modify the `cmdline.txt` boot file to automount and enable the feature.
 
-```
+```sh
 sudo nano /boot/firmware/cmdline.txt`
 ```
 And append the following at the end of the file. 
 
-```
+```sh
 cgroup_enable=memory swapaccount=1 cgroup_memory=1 cgroup_enable=cpuset
 ```
 ⚠️ Do not add it onto a new line. Just append after existing entries followed a space separator.
