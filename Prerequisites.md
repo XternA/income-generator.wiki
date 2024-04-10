@@ -3,7 +3,7 @@
 * A minimum of 4GB RAM is strongly recommended to avoid system swaps, slowdowns and future expansions.
 * Virtualization must be enabled in the BIOS to use Docker.
 * [Git](https://git-scm.com/downloads) to clone the project and perform updates directly from the tool.
-* Latest version of Docker must already be installed which includes Docker compose, and auto-run on startup to run the stack. Follow the guide to your platform https://docs.docker.com/get-docker to install to use the built-in script tool.
+* Latest version of Docker must already be installed which includes Docker compose, and auto-run on startup to run the stack. Follow the guide to your platform https://docs.docker.com/get-docker to install or use the built-in script tool to install instead.
 
 # ARM Devices
 ARM devices (like Raspberry Pi and Apple Silicon) are required to install an emulation layer to run non-native docker images that are X86_64-based.
