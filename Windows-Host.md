@@ -6,7 +6,7 @@ As the tool is primarily written for Linux, as well as Docker in Windows also ru
 
 Windows users can simply take full advantage of directly running a full-fledged Linux environment within Windows.
 
-Provided you've gone through the [prerequisites](Windows-Guide) with WSL available.
+Provided you've gone through the [prerequisites](Windows-Guide) with WSL enabled.
 
 Open the command line (Run as administrator - Required just during this process), then run the following:
 ```batch
