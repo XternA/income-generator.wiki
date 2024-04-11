@@ -2,9 +2,9 @@
 
 Windows users can use the tool under WSL (Windows Subsystem For Linux). Make sure it's under WSL2 for better compatibility.
 
-As the tool is primarily written for Linux based as well as Docker in Windows also runs the underlying technology in the Linux subsystem. There is no need to rewrite or port the tool over to the Windows shell.
+As the tool is primarily written for Linux, as well as Docker in Windows also runs using the underlying technology utilising the Linux subsystem, there is no need to rewrite or port the tool over to the Windows shell.
 
-Windows users can directly benefit from running a full-fledged Linux environment from within Windows.
+Windows users can simply take full advantage of directly running a full-fledged Linux environment within Windows.
 
 Provided you've gone through the [prerequisites](Windows-Guide) with WSL available.
 
