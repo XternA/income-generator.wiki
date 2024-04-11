@@ -53,7 +53,7 @@ Therefore, to keep the applications running ensure that if you do open the Docke
 
 The tool can directly install Docker in Windows, but it is also fine to manually pre-install it beforehand.
 
-Read on if you want to install it manually.
+It's also useful to read through and understand what's going on even though if decide to install via the tool.
 
 Even though when installing Docker, it's installed in the Windows host (this is the same when installing from the tool), Docker Engine effectively uses the WSL subspace, which means we can technically run the tool in Linux but on Windows.
 
