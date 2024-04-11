@@ -30,7 +30,7 @@ Refer to the [Docker Installation](Docker-Installation#windows) guide.
 
 ## Update The Windows Bootstrap Script
 To get the latest updates to the Windows bootstrap script, open the command line (as administrator) and re-run the command to download and overwrite the old script:
-```batch
+```markdown
 curl -o %windir%\igm.bat --ssl-no-revoke -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
 ```
 The bootstrap script is now the latest. This doesn't affect the underlying tool script at all.
