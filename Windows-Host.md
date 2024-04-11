@@ -9,7 +9,7 @@ Windows users can simply take full advantage of directly running a full-fledged 
 Provided you've gone through the [prerequisites](Windows-Guide) with WSL enabled.
 
 Open the command line (Run as administrator - Required just during this process), then run the following:
-```batch
+```markdown
 curl -o %windir%\igm.bat --ssl-no-revoke -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
 ```
 This will get the initialiser script and configure everything including getting the tool. This script will essentially be registered as the alias `igm` for global accessibility. It will be placed in your relevant Windows system folder usually `C:\Windows` dir. (hence required elevated rights) it's already recognised without needing to define environment variables.
