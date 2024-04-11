@@ -51,9 +51,9 @@ Therefore, to keep the applications running ensure that if you do open the Docke
 ## Windows
 ⚠️ Refer to the **[Windows guide](Windows-Guide)** on setup and configurations before proceeding here.
 
-On Windows host, it is recommended to install Docker first before running the tool. There is no support for installing from within the tool.
+The tool can directly install Docker in Windows, but it is also fine to manually pre-install it beforehand.
 
-This is to avoid having to port the scripts over to the Windows batch script as the tool is written in Shell. Since Docker, despite being installed within the Windows host directory, Docker Engine effectively uses the WSL subspace, which means we can technically run the tool in Linux, but on Windows.
+Even though when installing Docker, it's installed in the Windows host (this is the same when installing from the tool), Docker Engine effectively uses the WSL subspace, which means we can technically run the tool in Linux but on Windows.
 
 To install Docker Desktop (no CLI-only version). In the Windows Terminal type:
 ```batch
