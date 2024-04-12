@@ -1,8 +1,8 @@
-Once registered the tool, it can be run from anywhere within the terminal.
+Once the tool has been registered, it can be executed and run from anywhere thin the command line.
 
 Just simply type `igm` and execute.
 
-```
+```markdown
 Income Generator Application Manager
 ----------------------------------------
 
@@ -46,7 +46,7 @@ All secrets are stored locally within the `.env` file.
 ## Configurations
 For example, you can also register the accounts from the tool itself. It will direct you to the browser to register the account along with some tips that you are required to do to register the device onto the account.
 
-```
+```markdown
 [ EARNAPP ]
 Go to https://bit.ly/4a4XJLF to register account. (CTRL + Click)
  - If previously installed. Obtain UUID from the dashboard to re-assign. Recommended, otherwise new UUID is generated. Go to dashboard to register device.
