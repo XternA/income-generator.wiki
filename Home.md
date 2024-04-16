@@ -24,6 +24,7 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 
 ### Troubleshoot
 1. [Resource Limits - Enabling CGroups](wiki/Enabling-CGroups)
+2. [Can't Install Applications](wiki/Can't-Install-Applications)
 
 ### Reference
 1. [FAQ](wiki/FAQ)
