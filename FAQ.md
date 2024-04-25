@@ -30,7 +30,7 @@ This will vary based on multiple factors:
 * Demand for data from the application. No demand means no earning.
 * Device uptime.
 
-Typically if the device is running 24/7 with enough traffic then the earnings will go up. You could expect to earn around $10-$20 per month. A good example is to run it on a Raspberry Pi 3/4, which uses very little resources and electricity, making it perfect to run 24/7.
+Typically if the device is running 24/7 with enough traffic then the earnings will go up. You could expect to earn around $10-$20 per month. This is being on the modest side. A good example is to run it on a Raspberry Pi 3/4, which uses very little resources and electricity, making it perfect to run 24/7.
 
 This tool aims to provide another form of passive income that doesn't require any form of investment or effort put in whilst utilising existing hardware that's either in use or dormant and an internet connection that's already an expense. Treat this type of income like a dividend or interest earned from savings in the bank. With a mindset like that, you'd get a lot more out of this tool if you approach it this way. Of course, you can withdraw the money and grow it further elsewhere.
 
