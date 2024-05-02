@@ -8,7 +8,7 @@ Payout method usually just requires registering the email, wallet address etc. o
 For auto-payouts, they will just happen automatically.
 
 For example below auto pays out into a PayPal account which can then be further distributed into other accounts of choice.
-<img src="https://github.com/XternA/income-generator/assets/9136075/3e9291c0-fc38-4302-a34a-18a9f1d1e93b" width=40% height=40%>
+<img src="https://github.com/XternA/income-generator/assets/9136075/3e9291c0-fc38-4302-a34a-18a9f1d1e93b" width=55% height=55%>
 
 In other options where manual withdraws are required, you will simply choose the available vendor of choice and process the withdrawal yourself.
 
@@ -18,9 +18,9 @@ In other options where manual withdraws are required, you will simply choose the
 ### Payment History
 Payment history is also shown on the payment history page. This is one way to check the status of the withdrawal.
 
-<img src="https://github.com/XternA/income-generator/assets/9136075/9c66d93d-743c-4e75-8114-b214c3a07ed3" width=65% height=65%>
+<img src="https://github.com/XternA/income-generator/assets/9136075/9c66d93d-743c-4e75-8114-b214c3a07ed3" width=75% height=75%>
 
-<img src="https://github.com/XternA/income-generator/assets/9136075/4fc074d7-fca4-44d6-b512-663f6fbb6e0b" width=50% height=50%>
+<img src="https://github.com/XternA/income-generator/assets/9136075/4fc074d7-fca4-44d6-b512-663f6fbb6e0b" width=70% height=70%>
 
 ### Cryptocurrency
 Crypto options will require you to provide a wallet address of a wallet you own. Depending on the coin or token, you may need different wallets if your intended wallet doesn't support the type of cryptocurrencies.
