@@ -2,7 +2,7 @@
 
 #### 2024-05-05
 * Added [Honeygain Pot](https://github.com/XternA/honeygain-pot) to the stack.
-  - Honeygain Pot will automatically, claim daily pot reward to boost overall Honeygain earning.
+  - Honeygain Pot will automatically claim daily pot rewards to boost overall Honeygain earning.
 * Added alternative minimum CPU limit for processes that need a base minimum CPU **0.6**, to function properly.
   - It is strongly recommended to copy the credential settings if you have the current latest update, reset all settings and reapply the credentials without going through setup again.
   - Alternatively, reset all changes and go through the setup process again.
