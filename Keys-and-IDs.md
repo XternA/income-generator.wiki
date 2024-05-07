@@ -21,7 +21,7 @@ In the event, the UUID is needed again for re-registering the same machine. Obta
 This UUID can then be re-applied when configuring the app's credentials in the tool's setup configurations.
 ```markdown
 [ EARNAPP ]
-Go to https://bit.ly/4a4XJLF to register account. (CTRL + Click)
+Go to https://bit.ly/4a4XJLF to register an account. (CTRL + Click)
  - If previously installed. Obtain UUID from the dashboard to re-assign. Recommended, otherwise new UUID is generated. Go to dashboard to register device.
 Do you want to auto-generate a new UUID for EARNAPP_DEVICE_UUID? (y/n): n
 Do you want to define an existing UUID? (y/n): y
@@ -52,6 +52,28 @@ For example:
 2024/04/09 01:03:03 Status: OK
 ```
 Take this device key to register in the dashboard.
+
+## Machine ID
+A machine ID is a bit like a seed phrase (recovery phrase), a hex string used for generating the corresponding device key. This is important because applications such as `Spide Network` depends on the machine ID to rehash and generate a device key based on the given machine ID.
+
+You will always be able to regenerate the same device key if you know the machine ID. But you can't reverse the device key to get the machine ID.
+
+Why is this important? If you need to reinstall or migrate the device instance to new hardware, the device is already registered so you want to re-use the same device. Having the same device key that's already registered on the application which doesn't permit deletion once registered overcomes this limitation.
+
+When setting up the configuration for deployment the first time, opt to auto-generate a machine ID. This will create a new machine ID stored in the `.env` config file, which can be viewed from the tool later on. On auto-generating the machine ID, it will also display this for reference.
+
+The next time the application is redeployed on the same machine that has the config file configured will reuse the same machine ID unless you re-generate a new machine ID.
+
+This command can also used to fetch the machine ID from the docker logs.
+```yaml
+docker logs <app_name> 2>&1 | grep "Machine ID"
+```
+
+Migrating an existing device machine or upgrading, make a note of this machine ID and re-apply it in the config setup phase to reuse the same ID for the device that has been migrated.
+
+⚠️ A separate machine ID should correspond to each device that has been registered. For example, if you have deployed onto 3 separate machines, there should be a unique machine ID for each so the device key doesn't clash. But to re-registered an existing device the same machine ID should be used.
+
+
 
 ## API Keys
 When it comes to API keys, these replace those applications that use the email and password authentication configuration of the application in the setup configuration process.
