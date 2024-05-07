@@ -19,7 +19,7 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 4. [Checking Logs](wiki/Checking-Logs)
 
 ### Usefulness
-1. [Keys & IDs](wiki/Keys-&-IDs)
+1. [Keys & IDs](wiki/Keys-and-IDs)
 2. [Payouts & Withdrawals](wiki/Payouts-&-Withdrawals)
 
 ### Troubleshoot
