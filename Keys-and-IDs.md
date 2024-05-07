@@ -62,6 +62,14 @@ Why is this important? If you need to reinstall or migrate the device instance t
 
 When setting up the configuration for deployment the first time, opt to auto-generate a machine ID. This will create a new machine ID stored in the `.env` config file, which can be viewed from the tool later on. On auto-generating the machine ID, it will also display this for reference.
 
+**Example**
+```yaml
+Do you want to auto-generate a new UUID for SPIDE_MACHINE_ID? (y/n): y
+A new UUID has been auto-generated for SPIDE_MACHINE_ID: d7c32028b7b6b062356224cb79eaf2e0
+
+Press Enter to continue...
+```
+
 The next time the application is redeployed on the same machine that has the config file configured will reuse the same machine ID unless you re-generate a new machine ID.
 
 This command can also used to fetch the machine ID from the docker logs.
