@@ -1,3 +1,6 @@
+Keys, IDs, API Keys, it's all the same thing here. The use of these keys is a form of identification when registering the device with the application so that it binds all earnings that the device earns to the app's account holder.
+
+
 ## Device ID (UUID)
 
 Applications that require the device ID when registering in the dashboard can be found during the setup configuration phase when auto-generating a UUID for the first time.
