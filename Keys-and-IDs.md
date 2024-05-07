@@ -71,7 +71,7 @@ docker logs <app_name> 2>&1 | grep "Machine ID"
 
 Migrating an existing device machine or upgrading, make a note of this machine ID and re-apply it in the config setup phase to reuse the same ID for the device that has been migrated.
 
-⚠️ A separate machine ID should correspond to each device that has been registered. For example, if you have deployed onto 3 separate machines, there should be a unique machine ID for each so the device key doesn't clash. But to re-registered an existing device the same machine ID should be used.
+⚠️ A separate machine ID should correspond to each device that has been registered. For example, if you have deployed onto multiple machines, there should be a unique machine ID for each so the device key doesn't clash. To re-register an existing device, the same machine ID should be used.
 
 
 
