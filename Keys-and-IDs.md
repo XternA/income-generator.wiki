@@ -73,8 +73,6 @@ Migrating an existing device machine or upgrading, make a note of this machine I
 
 ⚠️ A separate machine ID should correspond to each device that has been registered. For example, if you have deployed onto multiple machines, there should be a unique machine ID for each so the device key doesn't clash. To re-register an existing device, the same machine ID should be used.
 
-
-
 ## API Keys
 When it comes to API keys, these replace those applications that use the email and password authentication configuration of the application in the setup configuration process.
 
