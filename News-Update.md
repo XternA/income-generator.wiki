@@ -1,5 +1,15 @@
 ### Check here for the latest updates:
 
+#### 2024-05-08
+* Updated changes to Spide Network regarding device key.
+  - This fixed the issue where the device key was the same through all containers deployed across multiple machines.
+  - ⚠️ Recommend everyone update the tool to the latest version and do the following:
+    - If not updated the tool after 2024-05-05 then reset all settings after updating and go through all processes again, including resource limits.
+    - If already on the latest version before this reason then run the setup configuration again, and allow for Spide to generate a new machine ID.
+    - Use this new machine ID generated which will create a new device key. Register this device key into your Spide account.
+    - To reuse the same device key, use the machine ID saved in the config to reproduce the same device key.
+    - All details explained here: https://github.com/XternA/income-generator/wiki/Keys-and-IDs#machine-id
+
 #### 2024-05-05
 * Added [Honeygain Pot](https://github.com/XternA/honeygain-pot) to the stack.
   - Honeygain Pot will automatically claim daily pot rewards to boost overall Honeygain earning.
