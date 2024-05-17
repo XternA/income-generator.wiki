@@ -3,6 +3,7 @@
 #### 2024-05-17
 ℹ️ **WINDOWS USERS** ℹ️
 - Bootstrap script location has now moved away from the `%WINDIR%` directory, equivalent to `C:\Windows`. Please remove the `igm.bat` from this location.
+- No longer required elevated administrator permission.
 - The new location will now install the bootstrap script to `%APPDATA%` equivalent to `C:\Users\your_home_folder\Appdata\Roaming\IGM` of your OS drive.
 - An environment variable will need to be assigned to register the tool's path.
 - Run the [**Windows setup**](https://github.com/XternA/income-generator?tab=readme-ov-file#windows) again.
