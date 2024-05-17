@@ -7,8 +7,6 @@
 - An environment variable will need to be assigned to register the tool's path.
 - Run the [**Windows setup**](https://github.com/XternA/income-generator?tab=readme-ov-file#windows) again.
 
-
-
 #### 2024-05-08
 - Updated changes to Spide Network regarding device key.
   - This fixed the issue where the device key was the same through all containers deployed across multiple machines.
