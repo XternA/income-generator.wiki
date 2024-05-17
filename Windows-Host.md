@@ -32,9 +32,9 @@ You must ensure that the Docker engine daemon is running at all times, or starte
 
 Refer to the [Docker Installation](Docker-Installation#windows) guide.
 
-## Update The Windows Bootstrap Script
+## Update Bootstrap Script
 To get the latest updates to the Windows bootstrap script, open the command line and re-run the command to download and overwrite the old script:
 ```markdown
 curl -o %APPDATA%\IGM\igm.bat --create-dirs --ssl-no-revoke -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
 ```
-The bootstrap script is now the latest. This doesn't affect the underlying tool script at all.
+The bootstrap script is now the latest. This doesn't affect the underlying tool script at all. This only updates the bootstrap script in the event there is a new update.
