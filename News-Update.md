@@ -1,31 +1,40 @@
 ### Check here for the latest updates:
 
+#### 2024-05-17
+ℹ️ **WINDOWS USERS** ℹ️
+- Bootstrap script location has now moved away from the `%WINDIR%` directory, equivalent to `C:\Windows`. Please remove the `igm.bat` from this location.
+- The new location will now install the bootstrap script to `%APPDATA%` equivalent to `C:\Users\your_home_folder\Appdata\Roaming\IGM` of your OS drive.
+- An environment variable will need to be assigned to register the tool's path.
+- Run the [**Windows setup**](https://github.com/XternA/income-generator?tab=readme-ov-file#windows) again.
+
+
+
 #### 2024-05-08
-* Updated changes to Spide Network regarding device key.
+- Updated changes to Spide Network regarding device key.
   - This fixed the issue where the device key was the same through all containers deployed across multiple machines.
   - ⚠️ Recommend everyone update the tool to the latest version and do the following:
     - If not updated the tool after 2024-05-05 then reset all settings after updating and go through all processes again, including resource limits.
     - If already on the latest version before this reason then run the setup configuration again, and allow for Spide to generate a new machine ID.
     - Use this new machine ID generated which will create a new device key. Register this device key into your Spide account.
     - To reuse the same device key, use the machine ID saved in the config to reproduce the same device key.
-    - All details explained here: https://github.com/XternA/income-generator/wiki/Keys-and-IDs#machine-id
+    - All details are explained here: [**Keys & IDs**](https://github.com/XternA/income-generator/wiki/Keys-and-IDs#machine-id).
 
 #### 2024-05-05
-* Added [Honeygain Pot](https://github.com/XternA/honeygain-pot) to the stack.
+- Added [Honeygain Pot](https://github.com/XternA/honeygain-pot) to the stack.
   - Honeygain Pot will automatically claim daily pot rewards to boost overall Honeygain earnings.
-* Added alternative minimum CPU limit for processes that need a base minimum CPU **0.8**, to function properly.
+- Added alternative minimum CPU limit for processes that need a base minimum CPU **0.8**, to function properly.
   - It is strongly recommended to copy the credential settings if you have the current latest update, reset all settings, and reapply the credentials without going through setup again.
   - Alternatively, reset all changes and go through the setup process again.
   - Re-apply resource limit again.
 
 #### 2024-04-16
-* Added GaGaNode to the stack.
-* Moved EarnFM to the hosting category as can be installed on hosting/data center IPs.
+- Added GaGaNode to the stack.
+- Moved EarnFM to the hosting category as can be installed on hosting/data center IPs.
 
 #### 2024-04-11
-* Windows bootstrap script `start.bat` has been improved to auto-install `git` and check for `winget`.
-* Added sub-menu options to `Setup Configuration`. Now able to view and edit the `.env` config file from the tool.
-* Will now auto-run setup configuration if attempting to install apps and configs hasn't been completed.
+- Windows bootstrap script `start.bat` has been improved to auto-install `git` and check for `winget`.
+- Added sub-menu options to `Setup Configuration`. Now able to view and edit the `.env` config file from the tool.
+- Will now auto-run setup configuration if attempting to install apps and configs hasn't been completed.
 
 #### 2024-04-06
-* The latest release update supports Windows integration.
+- The latest release update supports Windows integration.
