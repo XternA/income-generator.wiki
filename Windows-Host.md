@@ -2,17 +2,21 @@
 
 Windows users can use the tool under WSL (Windows Subsystem For Linux). Make sure it's under WSL2 for better compatibility.
 
-As the tool is primarily written for Linux, as well as Docker in Windows also runs using the underlying technology utilising the Linux subsystem, there is no need to rewrite or port the tool over to the Windows shell.
+As the tool is primarily written for Linux, and Docker in Windows also runs using the underlying technology utilising the Linux subsystem, there is no need to rewrite or port the tool over to the Windows shell.
 
 Windows users can simply take full advantage of directly running a full-fledged Linux environment within Windows.
 
 Provided you've gone through the [prerequisites](Windows-Guide) with WSL enabled.
 
-Open the command line (Run as administrator - Required just during this process), then run the following:
+Open the command line then run the following to download the bootstrap script:
 ```markdown
-curl -o %windir%\igm.bat --ssl-no-revoke -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
+curl -o %APPDATA%\IGM\igm.bat --create-dirs --ssl-no-revoke -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
 ```
-This will get the initialiser script and configure everything including getting the tool. This script will essentially be registered as the alias `igm` for global accessibility. It will be placed in your relevant Windows system folder usually `C:\Windows` dir. (hence required elevated rights) it's already recognised without needing to define environment variables.
+Register the bootstrap script by adding an entry to the environment variable path.
+```
+for /f "delims=" %i in ('powershell -Command "[Environment]::GetEnvironmentVariable('Path', 'User')"') do set USERPATH=%i && setx PATH %USERPATH%;%APPDATA%\IGM
+```
+This will get the initializer script and configure everything including getting the tool. The bootstrap script will be registered with the alias `igm` for global accessibility. It will be placed in your relevant AppData folder under`\Users\your_home_folder\AppData\Roaming\IGM` dir.
 
 Everything will be running in the WSL environment. The tool is located in the home directory `~/` of the Linux structure.
 
@@ -29,8 +33,8 @@ You must ensure that the Docker engine daemon is running at all times, or starte
 Refer to the [Docker Installation](Docker-Installation#windows) guide.
 
 ## Update The Windows Bootstrap Script
-To get the latest updates to the Windows bootstrap script, open the command line (as administrator) and re-run the command to download and overwrite the old script:
+To get the latest updates to the Windows bootstrap script, open the command line and re-run the command to download and overwrite the old script:
 ```markdown
-curl -o %windir%\igm.bat --ssl-no-revoke -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
+curl -o %APPDATA%\IGM\igm.bat --create-dirs --ssl-no-revoke -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat
 ```
 The bootstrap script is now the latest. This doesn't affect the underlying tool script at all.
