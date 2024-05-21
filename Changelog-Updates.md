@@ -8,6 +8,11 @@ Update the tool to get the latest updates, then relaunch the tool to see the new
   - Already stored backup won't be removed when resetting everything. Has to be removed from the **`Backup & Restore Manager`**.
 - Overall enhancement on viewing credentials stored and prompts.
 - **`Update/Reset Config`** option is now renamed to **`Manage Tool`** to reflect the new changes and allow for future expansion.
+- Resource limit is the only thing that isn't preserved and reset to the original. You will need to only re-apply this limit as you see fit. A prompt message will remind you.
+
+There are two scenarios:
+1. You have a more recent version of the tool. Go ahead and update as usual.
+2. You have a much-dated version of the tool or you know you haven't updated it for a while. It is strongly recommended to reset everything first and update the tool. Yes, you will need to reconfigure settings again. But from this point onwards you shouldn't need to.
 
 #### 2024-05-17
 ℹ️ **WINDOWS USERS** ℹ️
