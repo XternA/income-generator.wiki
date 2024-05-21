@@ -12,7 +12,7 @@ Update the tool to get the latest updates, then relaunch the tool to see the new
 
 There are two scenarios:
 1. You have a more recent version of the tool. Go ahead and update as usual.
-2. You have a much-dated version of the tool or you know you haven't updated it for a while. It is strongly recommended to reset everything first and update the tool. Yes, you will need to reconfigure settings again. But from this point onwards you shouldn't need to.
+2. You have a much-dated version of the tool or you know you haven't updated it for a while. Please reset everything first and update the tool. Yes, you will need to reconfigure settings again. But from this point onwards you shouldn't need to.
 
 #### 2024-05-17
 ℹ️ **WINDOWS USERS** ℹ️
