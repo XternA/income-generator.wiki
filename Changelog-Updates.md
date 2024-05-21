@@ -1,5 +1,14 @@
 ### Check here for the latest updates:
 
+#### 2024-05-21
+Update the tool to get the latest updates, then relaunch the tool to see the new changes.
+
+- **New Feature** 🚀- Added backup and restore feature for managing stored credentials.
+  - Backup before updating the tool and restore afterward to retain any app credentials already configured.
+  - Already stored backup won't be removed when resetting everything. Has to be removed from the **`Backup & Restore Manager`**.
+- Overall enhancement on viewing credentials stored and prompts.
+- **`Update/Reset Config`** option is now renamed to **`Manage Tool`** to reflect the new changes and allow for future expansion.
+
 #### 2024-05-17
 ℹ️ **WINDOWS USERS** ℹ️
 - Bootstrap script location has now moved away from the `%WINDIR%` directory, equivalent to `C:\Windows`. Please remove the `igm.bat` from this location.
