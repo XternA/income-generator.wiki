@@ -15,4 +15,4 @@ permission denied while trying to connect to the Docker daemon socket at unix://
 
 Because Docker requires root privilege, for compatibility with macOS which doesn't allow execution using `sudo`, it's required to log out or restart the machine so that the docker user can be registered to the user group properly, instead of the tool executing using `sudo`.
 
-This issue will disappear afterwards after the initial reboot or re-logging back in.
+This issue will disappear after the initial reboot or re-logging back in.
