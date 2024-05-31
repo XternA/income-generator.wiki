@@ -1,6 +1,6 @@
 Within the options menu `Setup Configurations`, there is an option to `enable` or `disable` certain applications from being deployed.
 
-This will allow you to enable or disable an application if you don't wish to run it. Disabling an application also removes the entry when setting up the credentials.
+This will allow you to `enable` or `disable` an application if you don't wish to run it. Disabling an application also removes the entry when setting up the credentials.
 
 ```markdown
 Income Generator Application Manager
