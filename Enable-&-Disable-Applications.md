@@ -35,8 +35,18 @@ Options:
 Select to enable | disable application (1-16):
 ```
 
-## Backup & Restore
+For applications' credentials that haven't been configured and the application is set to enabled for installation then you will need to run the setup configuration to configure for that particular application before installing.
 
+## Deploying Applications
+When an application has previously been deployed and running, and the application is now marked as `disabled` state, it will not be automatically stopped. The application will still be running. Stopping all or removing applications will include the disabled applications, but starting all applications up won't include the disabled one.
+
+If you want to ensure the disabled application is no longer running it's recommended to do the following steps:
+1. Stop or remove all applications.
+2. Redeploy applications again.
+
+The disabled application will now be gone completely.
+
+## Backup & Restore
 The application's deployment state will be automatically backed up when resetting all settings back to default and can be restored anytime within the `Managed Tool` section. Once the restore is complete, the backup is removed.
 
 Any new applications that have been added to the tool and not present in the backup will be set as `enabled` by default and will be updated into the list that maintains this state.
