@@ -1,5 +1,7 @@
 Being able to disable specific applications from being deployed is useful to reserve resources or in case the application doesn't support your location or is unsupported on the device.
 
+>⚠️ *Disabling means you lose any future earnings from that application as it's no longer running.*
+
 Within the options menu `Setup Configurations`, there is an option to `enable` or `disable` certain applications from being deployed.
 
 This will allow you to `enable` or `disable` an application if you don't wish to run it. Disabling an application also removes the entry when setting up the credentials.
