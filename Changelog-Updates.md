@@ -1,5 +1,11 @@
 ### Check here for the latest updates:
 
+#### 2024-05-31
+**New Feature** 🚀
+* Added functionality to enable/disable specific applications from being deployed or installed for use.
+
+Refer to the [Enabled & Disabled Applications](https://github.com/XternA/income-generator/wiki/Enable-&-Disable-Applications) page guide.
+
 #### 2024-05-21
 Update the tool to get the latest updates, then relaunch the tool to see the new changes.
 
