@@ -3,6 +3,9 @@
 #### 2024-05-31
 **New Feature** 🚀
 * Added functionality to enable/disable specific applications from being deployed or installed for use.
+* Can now disable specific apps to save resources or it doesn't work on the device or is not supported in geolocation.
+* Update tool the relaunch the tool to see the new changes. No prior backup is required if on a recent version.
+* Find the option in `Setup Configuration` and in `Managed Tool`.
 
 Refer to the [Enabled & Disabled Applications](https://github.com/XternA/income-generator/wiki/Enable-&-Disable-Applications) page guide.
 
