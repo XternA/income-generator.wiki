@@ -17,6 +17,7 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 2. [Changing Resource Limits](wiki/Resource-Limits)
 3. [How to Update the Tool](wiki/How-To-Update)
 4. [Checking Logs](wiki/Checking-Logs)
+5. [Enable & Disable Applications](wiki/Enable-&-Disable-Applications)
 
 ### Usefulness
 1. [Keys & IDs](wiki/Keys-and-IDs)
