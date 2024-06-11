@@ -1,5 +1,14 @@
 ### Check here for the latest updates:
 
+#### 2024-06-11
+ℹ️ **WINDOWS USERS** ℹ️
+
+⚠️ All existing Windows users are strongly recommended to re-run the [Window bootstrap](https://github.com/XternA/income-generator#windows) command to get the script which will auto-update and replace the current one. Not required to run the tool.
+
+* Fixed issue with bootstrap script not registering and working if default WSL shell is `bash`, no problem if using something like `zsh` previously.
+* Overall improvements to the overall bootstrap script.
+* If `.aliase` file exists in the WSL environment then the tool's alias will be registered to the `.aliases` file, otherwise defaults to the default shell's `rc` file, e.g. `.bashrc`, `.zshrc`.
+
 #### 2024-05-31
 **New Feature** 🚀
 * Added functionality to enable/disable specific applications from being deployed or installed for use.
