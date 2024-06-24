@@ -1,6 +1,11 @@
 ### Check here for the latest updates:
 
-#### 2024-06-11
+## 2024-06-24
+* The tool is now capable of installing and enabling QEMU emulation layer for non `x86_64` platforms such as `ARM`.
+* This is done when installing Docker from the tool directly. Uninstalling will also remove the entry from being registered.
+* As usual, update the tool, then reload it for the changes to apply. This is now useful on new installs without needing to remember to enable QEMU.
+
+## 2024-06-11
 ℹ️ **WINDOWS USERS** ℹ️
 
 ⚠️ All existing Windows users are strongly recommended to re-run the [Window bootstrap](https://github.com/XternA/income-generator#windows) command to get the script which will auto-update and replace the current one. Not required to run the tool.
@@ -9,7 +14,7 @@
 * Overall improvements to the overall bootstrap script.
 * If `.aliase` file exists in the WSL environment then the tool's alias will be registered to the `.aliases` file, otherwise defaults to the default shell's `rc` file, e.g. `.bashrc`, `.zshrc`.
 
-#### 2024-05-31
+## 2024-05-31
 **New Feature** 🚀
 * Added functionality to enable/disable specific applications from being deployed or installed for use.
 * Can now disable specific apps to save resources or it doesn't work on the device or is not supported in geolocation.
@@ -18,7 +23,7 @@
 
 Refer to the [Enabled & Disabled Applications](https://github.com/XternA/income-generator/wiki/Enable-&-Disable-Applications) page guide.
 
-#### 2024-05-21
+## 2024-05-21
 Update the tool to get the latest updates, then relaunch the tool to see the new changes.
 
 - **New Feature** 🚀- Added backup and restore feature for managing stored credentials.
@@ -32,7 +37,7 @@ There are two scenarios:
 1. You have a more recent version of the tool. Go ahead and update as usual.
 2. You have a much-dated version of the tool or you know you haven't updated it for a while. Please reset everything first and update the tool. Yes, you will need to reconfigure settings again. But from this point onwards you shouldn't need to.
 
-#### 2024-05-17
+## 2024-05-17
 ℹ️ **WINDOWS USERS** ℹ️
 - Bootstrap script location has now moved away from the `%WINDIR%` directory, equivalent to `C:\Windows`. Please remove the `igm.bat` from this location.
 - No longer required elevated administrator permission.
@@ -40,7 +45,7 @@ There are two scenarios:
 - An environment variable will need to be assigned to register the tool's path.
 - Run the [**Windows setup**](https://github.com/XternA/income-generator?tab=readme-ov-file#windows) again.
 
-#### 2024-05-08
+## 2024-05-08
 - Updated changes to Spide Network regarding device key.
   - This fixed the issue where the device key was the same through all containers deployed across multiple machines.
   - ⚠️ Recommend everyone update the tool to the latest version and do the following:
@@ -50,7 +55,7 @@ There are two scenarios:
     - To reuse the same device key, use the machine ID saved in the config to reproduce the same device key.
     - All details are explained here: [**Keys & IDs**](https://github.com/XternA/income-generator/wiki/Keys-and-IDs#machine-id).
 
-#### 2024-05-05
+## 2024-05-05
 - Added [Honeygain Pot](https://github.com/XternA/honeygain-pot) to the stack.
   - Honeygain Pot will automatically claim daily pot rewards to boost overall Honeygain earnings.
 - Added alternative minimum CPU limit for processes that need a base minimum CPU **0.8**, to function properly.
@@ -58,14 +63,14 @@ There are two scenarios:
   - Alternatively, reset all changes and go through the setup process again.
   - Re-apply resource limit again.
 
-#### 2024-04-16
+## 2024-04-16
 - Added GaGaNode to the stack.
 - Moved EarnFM to the hosting category as can be installed on hosting/data center IPs.
 
-#### 2024-04-11
+## 2024-04-11
 - Windows bootstrap script `start.bat` has been improved to auto-install `git` and check for `winget`.
 - Added sub-menu options to `Setup Configuration`. Now able to view and edit the `.env` config file from the tool.
 - Will now auto-run setup configuration if attempting to install apps and configs hasn't been completed.
 
-#### 2024-04-06
+## 2024-04-06
 - The latest release update supports Windows integration.
