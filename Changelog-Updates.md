@@ -2,7 +2,7 @@
 
 ## 2024-06-25
 **New application NodePay added!** 🚀
-* See [**NodePay**](https://github.com/XternA/income-generator/wiki/NodePay) guide for setup.
+* See [**NodePay**](https://github.com/XternA/income-generator/wiki/NodePay) for more information and setup guide.
 * As always, update the tool to get the latest changes, and run the `Setup Configuration` to configure the application.
 * Re-run the `Install & Run Applications` to re-deploy and will install the new application.
 
