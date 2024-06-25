@@ -1,5 +1,7 @@
 # Overview
-NodePay is currently in the early access phase. Therefore the idea is to start earning until the payment process is released to cash in the payout returns.
+NodePay is currently in the early access phase, so be patient. The idea is to start earning until the payment process feature is ready to cash in the payout returns.
+
+The team is actively working on adding features.
 
 A referred link is required to register for an account directly at the moment, otherwise, you will need to join the waiting list for early access.
 
