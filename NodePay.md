@@ -1,7 +1,7 @@
 NodePay doesn't require a username and password for deploying and running the node. It is only required for creating an account and logging into the web UI.
 
 # Setup
-1. Log into NodePay.
+1. Log into [**NodePay**](https://app.nodepay.ai/dashboard).
 2. In the browser, open the `Developers Tools` (or press the F12 keyboard shortcut).
 3. Within the Developer's Tool, navigate to `Application (Chrome)` / `Storage (Firefox)`.
 4. Go to `Local Storage` > `https://app.nodepay.ai`
