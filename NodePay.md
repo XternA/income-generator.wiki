@@ -1,4 +1,6 @@
 # Overview
+![image](https://github.com/XternA/income-generator/assets/9136075/dbb75930-17f2-4342-8165-5c39b75a1441)
+
 NodePay is currently in the early access phase, so be patient. The idea is to start earning until the payment process feature is ready to cash in the payout returns.
 
 The team is actively working on adding features.
