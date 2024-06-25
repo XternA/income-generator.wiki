@@ -1,6 +1,13 @@
-NodePay doesn't require a username and password for deploying and running the node. It is only required for creating an account and logging into the web UI.
+# Overview
+NodePay is currently in the early access phase. Therefore the idea is to start earning until the payment process is released to cash in the payout returns.
+
+A referred link is required to register for an account directly at the moment, otherwise, you will need to join the waiting list for early access.
+
+Create and register an account [**here**](https://bit.ly/3zs6B0o).
 
 # Setup
+NodePay doesn't require a username and password for deploying and running the node. It is only required for creating an account and logging into the web UI.
+
 1. Login to [**NodePay**](https://app.nodepay.ai/dashboard).
 2. In the browser, open the `Developers Tools` (or press the F12 keyboard shortcut).
 3. Within the Developer's Tool, navigate to `Application (Chrome)` / `Storage (Firefox)`.
