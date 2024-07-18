@@ -36,7 +36,7 @@ This tool aims to provide another form of passive income that doesn't require an
 
 It isn't designed to make you rich overnight. Think of it as a little extra help when you need it.
 
-## Some Apps Arent Working. Is This Normal?
+## Some Apps Aren't Working. Is This Normal?
 Sometimes, some of the applications despite being deployed successfully and shown as running when viewing the status, might not be running properly when we inspect the logs.
 
 Unless it's unsupported on your device due to hardware constraints, usually we'd have to wait for a new version to be pushed out and there's not much we can do unless we tamper with the application and build a new image ourselves. 
@@ -46,6 +46,8 @@ As long as the stack is running fine, eventually when a new image is available f
 ## Why You Don't Support Proxies?
 Yes, technically you can use proxies to increase the potential income revenues as the stack deployed under a proxy is technically treated as a separate IP location, and there are versions out that support proxies. However, I don't recommend that.
 
-My reasoning is, that if you get caught spoofing, not only are you at risk of getting your accounts banned, IP blacklisted, you're ruining the rest of the community. The idea is to be smart here, if you're greedy, you're only going to risk losing one or many of your sources of income. 
+My reasoning is, that if you get caught spoofing, not only are you at risk of getting your accounts banned, IP blacklisted, you're ruining it for the rest of the community. The idea is to be smart here, if you're greedy, you're only going to risk losing one or many of your sources of income. 
 
 There are cases where an entire country was banned due to abusive use. I won't name the country but was it worth it? In the long term being able to keep the income source is far more important than short-term gains. Passive Income or getting rich is never an overnight thing.
+
+>_It's better to maintain account preservation, with consistency, even if it takes longer to earn for payouts. It's fully passive at the end of the day and money you don't need but a nice addition._
