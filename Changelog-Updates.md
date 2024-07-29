@@ -5,7 +5,7 @@
 - Added update notification. Tool will now notify when there is a new release marked.
   - Update is as usual via the update option in the tool.
 - Minor adjustments where warning is shown when trying to install applications and selective applications have been disabled or unconfigured.
-- Added Docker housekeeping for cleaning up orphaned applications (containers) and images. Running orphaned applications are not removed unless it's stopped.
+- Added Docker housekeeping for cleaning up orphaned applications (containers) and images downloaded. Running orphaned applications are not removed unless it's stopped.
   - This option is in `Manage Docker` sub-menu.
 - Minor general improvements overall.
 
