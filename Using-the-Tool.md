@@ -24,9 +24,9 @@ Calculated Reservation:   160 MB
 4. Stop Applications
 5. Remove Applications
 6. Show Installed Applications
-7. Install/Uninstall Docker
+7. Manage Docker
 8. Change Resource Limits
-9. Update/Reset Config
+9. Manage Tool
 0. Quit
 
 Select an option (1-9):
