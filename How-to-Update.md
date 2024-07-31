@@ -8,12 +8,14 @@ Your pre-configured configuration file is never overwritten as this is automatic
 Income Generator Application Manager
 ----------------------------------------
 
-1. Reset resource limit only
-2. Reset all back to default
-3. Check and get update
+1. Backup & restore config
+2. Manage application state
+3. Reset resource limit
+4. Reset all back to default
+5. Check and get update
 0. Return to Main Menu
 
-Select an option (1-3):
+Select an option (1-5):
 ```
 
 ⚠️ It is always recommended to re-run the `Setup configuration` option to update and configure any new applications that may be added to the stack.
