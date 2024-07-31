@@ -4,7 +4,7 @@ The tool is capable of performing an update in sync with this project repository
 
 Your pre-configured configuration file is never overwritten as this is automatically created the first time if it doesn't exist and is always stored locally within the tool's folder parent directory.
 
-```
+```markdown
 Income Generator Application Manager
 ----------------------------------------
 
