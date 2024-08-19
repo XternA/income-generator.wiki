@@ -39,7 +39,7 @@ igm help
 ```
 
 # How to Enable Quick Action Feature
-For all existing users who already have the tool installed, you will need to update the current `igm` registered alias command to accept arguments for this feature to work after updating the tool otherwise you simply won't see the new command option.
+For all existing users who already have the tool installed, you will need to update the current `igm` registered alias command to accept arguments for this feature to work after updating the tool, otherwise, you won't see the new command option.
 
 ℹ️ New users who have downloaded the tool after `v1.6` can ignore this as your registered `igm` command is already configured.
 
