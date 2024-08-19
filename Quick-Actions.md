@@ -1,3 +1,5 @@
+Starting with version **`1.6`**, introduces a new feature called **`Quick action`**.
+
 ```markdown
 Income Generator Application Manager
 ----------------------------------------
@@ -25,8 +27,6 @@ Usage: igm [command]
   igm edit             Edit configured credentials and config file directly.
   igm limit            Set the application resource limits.
 ```
-
-Starting with version **`1.6`**, introduces a new feature called **`Quick action`**.
 
 Quick action allows you manage and orchestrate the application stack without loading the Income Generator tool for commonly used operation.
 
