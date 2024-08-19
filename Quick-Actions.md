@@ -77,15 +77,22 @@ Run `igm` and update the tool through the system menu.
 
 ### Step 2
 Remove the old registered `igm` command alias. Run the following command in the command line:
+
+#### Linux
 ```sh
 sed -i '/alias igm=/d' $HOME/.aliases; sed -i '/alias igm=/d' "$HOME/.${SHELL##*/}rc"
+```
+
+#### macOS
+```sh
+sed -i '' '/alias igm=/d' "$HOME/.aliases"; sed -i '' '/alias igm=/d' "$HOME/.${SHELL##*/}rc"
 ```
 This will remove the `igm` command alias that has been registered so that the new one can be registered without conflict.
 
 ### Step 3
 Register the new `igm` command alias.
 ```sh
-echo "alias igm='sh -c \"cd ~/workspace/income-generator; sh start.sh \\\"\$@\\\"\" --'" >> ~/."${SHELL##*/}rc"; source ~/."${SHELL##*/}rc"
+echo "alias igm=\"sh -c 'cd ~/workspace/income-generator; sh start.sh \\\"\\\$@\\\"' --\"" >> ~/."${SHELL##*/}rc"; source ~/."${SHELL##*/}rc"
 ```
 
 ### Step 4
