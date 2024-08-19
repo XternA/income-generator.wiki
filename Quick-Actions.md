@@ -92,7 +92,7 @@ This will remove the `igm` command alias that has been registered so that the ne
 ### Step 3
 Register the new `igm` command alias.
 ```sh
-echo "alias igm=\"sh -c 'cd ~/workspace/income-generator; sh start.sh \\\"\\\$@\\\"' --\"" >> ~/."${SHELL##*/}rc"; source ~/."${SHELL##*/}rc"
+echo "alias igm=\"sh -c 'cd ~/.income-generator; sh start.sh \\\"\\\$@\\\"' --\"" >> ~/."${SHELL##*/}rc"; source ~/."${SHELL##*/}rc"
 ```
 
 ### Step 4
