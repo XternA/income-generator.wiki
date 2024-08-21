@@ -30,7 +30,7 @@ Usage: igm [command]
 
 Quick action is a set of CLI commands that allows you manage and orchestrate the application stack without loading the Income Generator tool for commonly used operation.
 
-This is useful for quickly `starting`, `stopping`, `change resource limits` or `redeploy` the application stack with quick action commands.
+It is not designed to replace using the tool UI, but useful for repeated tasks such as `starting`, `stopping`, `change resource limits` or `redeploy` the application stack with quick action commands. 
 
 To show the list of quick action commands, run the following:
 
