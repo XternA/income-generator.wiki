@@ -38,6 +38,8 @@ To show the list of quick action commands, run the following:
 igm help
 ```
 
+When you invoke a command, everything that you were familiar with the tool will be the same.
+
 # How to Enable Quick Action Feature
 For all existing users who already have the tool installed, you will need to update the current `igm` registered alias command to accept arguments for this feature to work after updating the tool, otherwise, you won't see the new command option.
 
