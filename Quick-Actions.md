@@ -28,7 +28,7 @@ Usage: igm [command]
   igm limit            Set the application resource limits.
 ```
 
-Quick action allows you manage and orchestrate the application stack without loading the Income Generator tool for commonly used operation.
+Quick action is a set of CLI commands that allows you manage and orchestrate the application stack without loading the Income Generator tool for commonly used operation.
 
 This is useful for quickly `starting`, `stopping`, `change resource limits` or `redeploy` the application stack with quick action commands.
 
