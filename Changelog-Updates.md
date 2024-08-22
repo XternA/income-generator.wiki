@@ -1,5 +1,14 @@
 ### Check here for the latest updates:
 
+## 2024-08-22
+**New Feature Release v1.6** 🚀
+- Introducing Quick Actions - A new set of CLI commands for common repeated operations.
+  - Refer to the [**Quick Actions**](wiki/Quick-Actions) guide to learn more.
+- Overall general improvements and fixes.
+- Switched `NodePay` image tag from `legacy` to `latest`. Redeploy after updating the tool to switch over to this image.
+
+ℹ️ As usual, after updating to the latest version, restart the tool to ensure the new changes to take effect.
+
 ## 2024-07-29
 **New Feature** 🚀
 - Added update notification. Tool will now notify when there is a new release marked.
