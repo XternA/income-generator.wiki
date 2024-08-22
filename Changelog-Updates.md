@@ -3,7 +3,7 @@
 ## 2024-08-22
 **New Feature Release v1.6** 🚀
 - Introducing Quick Actions - A new set of CLI commands for common repeated operations.
-  - Refer to the [**Quick Actions**](wiki/Quick-Actions) guide to learn more.
+  - Refer to the [**Quick Actions**](https://github.com/XternA/income-generator/wiki/Quick-Actions) guide to learn more.
 - Overall general improvements and fixes.
 - Switched `NodePay` image tag from `legacy` to `latest`. Redeploy after updating the tool to switch over to this image.
 
