@@ -18,6 +18,7 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 3. [How to Update the Tool](wiki/How-To-Update)
 4. [Checking Logs](wiki/Checking-Logs)
 5. [Enable & Disable Applications](wiki/Enable-&-Disable-Applications)
+6. [Quick Actions](wiki/Quick-Actions)
 
 ### Usefulness
 1. [Keys & IDs](wiki/Keys-and-IDs)
