@@ -3,7 +3,8 @@
 ## 2024-08-30
 **New Application Added** 🤑💵
 - Added new application `Bearshare` to the stack. New application means another income source. 💰🤑
-  - Don't forget to check the application chart table to see which type of IP it supports and device counts.
+  - Bearshare supports datacenter IP! But one device per unique IP.
+  - Don't forget to check the application chart table.
 - Minor tool update.
 
 ℹ️ As usual, after updating to the latest version, restart the tool to ensure the new changes to take effect.
