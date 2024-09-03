@@ -2,6 +2,7 @@
 
 ## 2024-09-03
 **Preparing for upcoming features lined up!** 🎉
+
 Not much overall in this update but still quite an important one. This update refactors the internal overall changes to the tool's structure in preparation for future updates and features lined up.
 * Overall tool refinement.
 * New `Selective application` option when installing application will displays the apps that will be installed.
