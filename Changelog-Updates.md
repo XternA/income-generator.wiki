@@ -1,5 +1,13 @@
 ### Check here for the latest updates:
 
+## 2024-09-03
+**Preparing for upcoming features lined up!** 🎉
+Not much overall in this update but still quite an important one. This update refactors the internal overall changes to the tool's structure in preparation for future updates and features lined up.
+* Overall tool refinement.
+* New `Selective application` option when installing application will displays the apps that will be installed.
+
+⚠️ Please read the release note instructions for [**v1.8**](https://github.com/XternA/income-generator/releases/tag/1.8) before updating to this version.
+
 ## 2024-08-30
 **New Application Added** 🤑💵
 - Added new application `Bearshare` to the stack. New application means another income source. 💰🤑
