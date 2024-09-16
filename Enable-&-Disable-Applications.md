@@ -2,9 +2,7 @@ Being able to disable specific applications from being deployed is useful to res
 
 >⚠️ *Disabling means the application will no longer be deployed and will result in no future earnings.*
 
-Within the options menu `Setup Configurations`, there is an option to `enable` or `disable` certain applications from being deployed.
-
-Alternatively, you may also access this directly via the CLI command `igm app`.
+Within the options menu `Setup Configurations`, there is an option to `enable` or `disable` certain applications from being deployed. Alternatively, you may also access this directly via the CLI command `igm app`.
 
 This will allow you to `enable` or `disable` an application if you don't wish to run it. Disabling an application also removes the entry when setting up the credentials.
 
