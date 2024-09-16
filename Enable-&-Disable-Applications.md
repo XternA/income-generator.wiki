@@ -8,7 +8,7 @@ This will allow you to `enable` or `disable` an application if you don't wish to
 
 ![image](https://github.com/user-attachments/assets/a21db2de-7bb4-4f2b-a46c-86e4d428f4b9)
 
-For applications' credentials that haven't been configured and the application is set to enabled for installation then you will need to rhttps://github.com/XternA/income-generator/wiki/_newun the setup configuration to configure for that particular application before installing.
+For applications' credentials that haven't been configured and the application is set to enabled for installation then you will need to run the setup configuration to configure for that particular application before installing.
 
 ## Deploying Applications
 When an application has previously been deployed and running, and the application is now marked as `disabled` state, it will not be automatically stopped. The application will still be running. Stopping all or removing applications will include the disabled applications, but starting all applications up won't include the disabled one.
