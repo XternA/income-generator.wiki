@@ -18,6 +18,13 @@ You can also check the application name with `igm show` to list all the installe
 
 Applications that have stopped will be auto-removed and cleaned up on the next redeployment.
 
+# Service Applications
+These are anything other than the main applications counted as an income source. Instead these applications are usually bots, or aiding applications, meant to be installed once only. The purpose of the se service applications or bots are to assist in increasing the overall earning of a supported application.
+
+For example, `Honeygain` and `Bearshare` both allows you to claim daily rewards which contributes to your overall earnings. However, they require that you must manually log into the dashboard daily to claim the rewards, only if you've reached the threshold, otherwise you have to keep checking.
+
+These service applications or bots will automate these process daily without manual intervention. 
+
 # All Other Options
 If you select any of the other options other than `Selective applications` which allows you to choose and preview before installing, the following other options are pre-defined base on the Application Table Definition.
 
