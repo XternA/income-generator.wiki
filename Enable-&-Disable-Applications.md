@@ -6,40 +6,9 @@ Within the options menu `Setup Configurations`, there is an option to `enable` o
 
 This will allow you to `enable` or `disable` an application if you don't wish to run it. Disabling an application also removes the entry when setting up the credentials.
 
-```markdown
-Income Generator Application Manager
-----------------------------------------
+![image](https://github.com/user-attachments/assets/a21db2de-7bb4-4f2b-a46c-86e4d428f4b9)
 
-Disabled applications will not be deployed.
-
-No.  App Name              Status
----  --------------------  --------
-1    EARNAPP               Enabled
-2    HONEYGAIN             Enabled
-3    PEER2PROFIT           Disabled
-4    TRAFFMONETIZER        Enabled
-5    PAWNS                 Enabled
-6    REPOCKET              Disabled
-7    PACKETSTREAM          Enabled
-8    PROXYRACK             Enabled
-9    PROXYLITE             Enabled
-10   EARNFM                Enabled
-11   SPEEDSHARE            Disabled
-12   SPIDE                 Disabled
-13   GRASS                 Enabled
-14   MYSTERIUM             Enabled
-15   BITPING               Enabled
-16   GAGANODE              Enabled
-
-Options:
-  e = enable all
-  d = disable all
-  0 = exit
-
-Select to enable | disable application (1-16):
-```
-
-For applications' credentials that haven't been configured and the application is set to enabled for installation then you will need to run the setup configuration to configure for that particular application before installing.
+For applications' credentials that haven't been configured and the application is set to enabled for installation then you will need to rhttps://github.com/XternA/income-generator/wiki/_newun the setup configuration to configure for that particular application before installing.
 
 ## Deploying Applications
 When an application has previously been deployed and running, and the application is now marked as `disabled` state, it will not be automatically stopped. The application will still be running. Stopping all or removing applications will include the disabled applications, but starting all applications up won't include the disabled one.
