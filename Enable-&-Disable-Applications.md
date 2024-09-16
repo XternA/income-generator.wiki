@@ -19,6 +19,8 @@ If you want to ensure the disabled application is no longer running it's recomme
 
 The disabled application will now be gone completely.
 
+Refer to [App Installation](App-Installation) on how these options affect installation.
+
 ## Backup & Restore
 The application's deployment state will be automatically backed up when resetting all settings back to default and can be restored anytime within the `Managed Tool` section. Once the restore is complete, the backup is removed.
 
