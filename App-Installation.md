@@ -19,11 +19,15 @@ You can also check the application name with `igm show` to list all the installe
 Applications that have stopped will be auto-removed and cleaned up on the next redeployment.
 
 # Service Applications
-These are anything other than the main applications counted as an income source. Instead these applications are usually bots, or aiding applications, meant to be installed once only. The purpose of the se service applications or bots are to assist in increasing the overall earning of a supported application.
+Service applications are supplementary, that are not considered primary income sources. Instead, they typically function as bots or support applications, designed for single-time installation (only once on a delegated device only). Their primary role is to enhance the overall earnings of a main application by providing additional assistance.
 
-For example, `Honeygain` and `Bearshare` both allows you to claim daily rewards which contributes to your overall earnings. However, they require that you must manually log into the dashboard daily to claim the rewards, only if you've reached the threshold, otherwise you have to keep checking.
+![image](https://github.com/user-attachments/assets/1db1add1-c9f7-4e69-9716-79ecd8e4f05e)
 
-These service applications or bots will automate these process daily without manual intervention. 
+For instance, applications like `Honeygain` and `Bearshare` offer daily rewards that contribute to your total earnings. However, these rewards require you to manually log into the dashboard each day to claim them, but only if you have met the required threshold; otherwise, frequent checking is necessary.
+
+These service applications or bots automate this process, handling the daily tasks without the need for manual intervention.
+
+Applications of this nature will be categorized under the `Service` type.
 
 # All Other Options
 If you select any of the other options other than `Selective applications` which allows you to choose and preview before installing, the following other options are pre-defined base on the Application Table Definition.
