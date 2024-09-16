@@ -18,6 +18,8 @@ docker stop <application_name>
 ```
 You can also check the application name with `igm show` to list all the installed applications.
 
+Applications that have stopped will be auto-removed and cleaned up on the next redeployment.
+
 # All Other Options
 If you select any of the other options other than `Selective applications` which allows you to choose and preview before installing, the following other options are pre-defined base on the Application Table Definition.
 
