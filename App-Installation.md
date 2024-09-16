@@ -1,5 +1,3 @@
-> Work in progress
-
 When installing applications, if you choose `Selective application`, you will be presented with the following menu system.
 
 This will allow you to install based on what applications you've selected.
