@@ -17,3 +17,13 @@ Applications which you don't want to be installed but are already running will b
 docker stop <application_name>
 ```
 You can also check the application name with `igm show` to list all the installed applications.
+
+# All Other Options
+If you select any of the other options other than `Selective applications` which allows you to choose and preview before installing, the following other options are pre-defined base on the Application Table Definition.
+
+![image](https://github.com/user-attachments/assets/5c4327aa-4a7d-493d-899b-17356178bbfd)
+
+For instance, if you're installing on a server, the fastest way to install all applications that only supports hosting IPs, you would just choose option 3. This will override any applications you have enabled or disabled. 
+
+These options are good if you intend to install everything don't want to worry if a certain applications supports hosting or residential only.
+
