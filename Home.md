@@ -19,6 +19,7 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 4. [Checking Logs](wiki/Checking-Logs)
 5. [Enable & Disable Applications](wiki/Enable-&-Disable-Applications)
 6. [Quick Actions](wiki/Quick-Actions)
+7. [Selective App Installation](wiki/App-Installation)
 
 ### Usefulness
 1. [Keys & IDs](wiki/Keys-and-IDs)
