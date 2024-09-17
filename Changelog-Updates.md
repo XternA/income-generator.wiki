@@ -14,6 +14,8 @@ than before.
 
 Please see the [Selective App Installation](https://github.com/XternA/income-generator/wiki/App-Installation) guide for detail.
 
+ℹ️ As usual, after updating to the latest version, restart the tool to ensure the new changes to take effect.
+
 ## 2024-09-03
 **Preparing for upcoming features lined up!** 🎉
 
