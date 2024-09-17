@@ -29,6 +29,8 @@ These service applications or bots automate this process, handling the daily tas
 
 Applications of this nature will be categorized under the `Service` type.
 
+ℹ️ Note that service application usually share the same credentials as the main app counterpart, so you will need to enable the application first and configure the credentials via `Setup configuration` option or `igm setup` CLI command, before disabling it if you want to only install the service counterpart and not the main application.
+
 # All Other Options
 If you select any of the other options other than `Selective applications` which allows you to choose and preview before installing, the following other options are pre-defined base on the Application Table Definition.
 
