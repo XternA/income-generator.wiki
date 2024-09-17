@@ -1,5 +1,19 @@
 ### Check here for the latest updates:
 
+## 2024-09-17
+**New Bearshare Pot service application added!** 🤑💵
+
+Release note [**v1.9**](https://github.com/XternA/income-generator/releases/tag/1.9).
+
+* This update includes overall improvement and optimisation to the application info display menu and app selection. Now loads more instantly and faster 
+* New overhaul `Selective application` display menu now shows the types of apps in categories.
+than before.
+* Updated CLI command options.
+* New service application [Bearshare Pot](https://github.com/XternA/bearshare-pot) integrated into the tool.
+  * This service app is for auto-claiming `Bearshare` daily reward.
+
+Please see the [Selective App Installation](https://github.com/XternA/income-generator/wiki/App-Installation) guide for detail.
+
 ## 2024-09-03
 **Preparing for upcoming features lined up!** 🎉
 
