@@ -38,5 +38,5 @@ If you select any of the other options other than `Selective applications` which
 
 For instance, if you're installing on a server, the fastest way to install all applications that only supports hosting IPs, you would just choose option 3. This will override any applications you have enabled or disabled. 
 
-These options are good if you intend to install everything don't want to worry if a certain applications supports hosting or residential only.
+These options are good if you intend to install everything and don't want to worry if a certain applications supports hosting or residential only.
 
