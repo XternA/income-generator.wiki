@@ -1,5 +1,14 @@
 ### Check here for the latest updates:
 
+## 2024-09-18
+**Change of image registry**
+
+Release [**v1.9.1**](https://github.com/XternA/income-generator/releases/tag/1.9.1).
+
+- You will need to update to this version and redeploy the following in order receive future updates for `Honeygain Pot` and `Bearashare-Pot`.
+
+Refer to [release v1.9](https://github.com/XternA/income-generator/releases/tag/1.9) for the latest changes and updates.
+
 ## 2024-09-17
 **New Bearshare Pot service application added!** 🤑💵
 
