@@ -20,7 +20,6 @@ Select an option (1-7):
 
 > ℹ️ As this is the first proxy feature release, it will come with some limitations. As future updates are rolled out, expect for this to be further refined and enhanced.
 
-
 Multi-Proxy is supported, via a list of defined proxy entries, easily scale up and create multiple instances using Income Generator's proxy menu without requiring additional setup or reconfiguration.
 
 This allows you to deploy proxy applications alongside standard non-proxy instances whilst using the same setup file.
@@ -32,6 +31,8 @@ igm proxy
 ```
 CLI commands for proxy operation is also available. See `igm help` for a list of commands.
 
+## Installation
+
 Proxy entries must be defined with the following schema format:
 
 - **With Authentication**
@@ -39,8 +40,42 @@ Proxy entries must be defined with the following schema format:
 - **Without Authentication**
   - protocol://proxy_url:proxy_port
 
+When installing proxy applications, it will show details of the application grouping as shown:
+
+```java
+Total Proxies: 6
+
+[ Installing Proxy Set 1 ]
+Proxy Address:  231.482.86.178:2242
+Proxy Protocol: Socks5
+ -> repocket-1
+ -> earnfm-1
+ -> bearshare-1
+ -> packetshare-1
+
+[ Installing Proxy Set 2 ]
+Proxy Address:  12.426.575.17:2242
+Proxy Protocol: Socks5
+ -> repocket-2
+ -> earnfm-2
+ -> bearshare-2
+ -> packetshare-2
+```
+
 ## Current Supported Apps
 As of now, applications with defined port numbers and with unique UUID's auto-generated are currently not supported. Please refrain from installing them or you will cause issues with your current setup.
 
+| Application | Supported | Max Devices | Application | Supported | Max Devices |
+| --- | :---:| :---: | --- | :---: | :---: |
+| **EARNAPP**        | :x:                | 15        | **SPEEDSHARE**  | :x:                | Unlimited |
+| **HONEYGAIN**      | :x:                | 10        | **SPIDE**       | :x:                | Unlimited |
+| **PEER2PROFIT**    | :white_check_mark: | Unlimited | **GRASS**       | :white_check_mark: | Unlimited |
+| **TRAFFMONETIZER** | :white_check_mark: | Unlimited | **MYSTERIUM**   | :x:                | Unlimited |
+| **PAWNS**          | :white_check_mark: | Unlimited | **BITPING**     | :white_check_mark: | Unlimited |
+| **REPOCKET**       | :white_check_mark: | Unlimited | **GAGANODE**    | :white_check_mark: | Unlimited |
+| **PACKETSTREAM**   | :white_check_mark: | Unlimited | **NODEPAY**     | :white_check_mark: | 250       |
+| **PROXYRACK**      | :x:                | 500       | **BEARSHARE**   | :white_check_mark: | Unlimited |
+| **PROXYLITE**      | :white_check_mark: | Unlimited | **PACKETSHARE** | :white_check_mark: | Unlimited |
+| **EARNFM**         | :white_check_mark: | Unlimited |
 
-
+Be careful when deploying proxy for applications have a limit to the amount of devices that can be added, specifically ones that can't be removed once the device has been registered to the account.
