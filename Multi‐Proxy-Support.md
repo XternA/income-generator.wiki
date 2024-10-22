@@ -19,9 +19,9 @@ Configure application credentials with `Setup Configuration` in Income Generator
 Proxy entries must be defined with the following schema format:
 
 - **With Authentication**
-  - protocol://username:password@proxy_url:proxy_port
+  - protocol://user:password@ip:port
 - **Without Authentication**
-  - protocol://proxy_url:proxy_port
+  - protocol://ip:port
 
 On deploying proxy applications, each application is grouped under each deploying proxy entry as shown:
 
