@@ -1,9 +1,22 @@
 ### Check here for the latest updates:
 
+## 2024-10-22
+**Multi-Proxy Support 🌐🚀🎉**
+
+Release [**v1.11**](https://github.com/XternA/income-generator/releases/tag/1.11)
+
+- Multi-Proxy support is now supported in IGM.
+- Easily scale and deploy proxy applications alongside non-proxy applications.
+- Proxy applications scaled based on the number of proxy entries defined.
+- Traffmonetizer container name is changed from `tm` to `traffmonetizer`, will require redeploying.
+- Selective applications is independent on both non-proxy and proxy applications.
+
+Refer to [release v1.11](https://github.com/XternA/income-generator/releases/tag/1.11) for the latest changes and update instructions before updating to this version.
+
 ## 2024-09-18
 **Change of image registry**
 
-Release [**v1.9.1**](https://github.com/XternA/income-generator/releases/tag/1.9.1).
+Release [**v1.9.1**](https://github.com/XternA/income-generator/releases/tag/1.9.1)
 
 - You will need to update to this version and redeploy the following in order receive future updates for `Honeygain Pot` and `Bearashare-Pot`.
 
@@ -12,7 +25,7 @@ Refer to [release v1.9](https://github.com/XternA/income-generator/releases/tag/
 ## 2024-09-17
 **New Bearshare Pot service application added!** 🤑💵
 
-Release note [**v1.9**](https://github.com/XternA/income-generator/releases/tag/1.9).
+Release note [**v1.9**](https://github.com/XternA/income-generator/releases/tag/1.9)
 
 * This update includes overall improvement and optimisation to the application info display menu and app selection. Now loads more instantly and faster 
 * New overhaul `Selective application` display menu now shows the types of apps in categories.
