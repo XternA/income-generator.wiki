@@ -43,10 +43,10 @@ Unless it's unsupported on your device due to hardware constraints, usually we'd
 
 As long as the stack is running fine, eventually when a new image is available from Docker Hub, the tool stack will automatically fetch the new image and apply the update changes. Just give it some time.
 
-## Why You Don't Support Proxies?
-Yes, technically you can use proxies to increase the potential income revenues as the stack deployed under a proxy is technically treated as a separate IP location, and there are versions out that support proxies. However, I don't recommend that.
+## Multi-Proxy Support?
+Income Generator has multi-proxy support, allowing easy and effortless scalability and increased earnings. Each applications, deployed and assigned under a proxy IP is treated as a unique device due to different IP address assignment. Though be mindful not to be greedy.
 
-My reasoning is, that if you get caught spoofing, not only are you at risk of getting your accounts banned, IP blacklisted, you're ruining it for the rest of the community. The idea is to be smart here, if you're greedy, you're only going to risk losing one or many of your sources of income. 
+It's possible to scale up 50 instances and see faster earning results but at a risk. Your account can easily be caught for spoofing, not only are you at risk of getting your accounts banned, IP blacklisted, you're ruining it for the rest of the community. The idea is to be smart here, if you're greedy, you're only going to risk losing one or many of your sources of income. 
 
 There are cases where an entire country was banned due to abusive use. I won't name the country but was it worth it? In the long term being able to keep the income source is far more important than short-term gains. Passive Income or getting rich is never an overnight thing.
 
