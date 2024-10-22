@@ -1,20 +1,4 @@
-```markdown
-Income Generator Proxy Manager
-----------------------------------------
-
-Available Proxies: 6
-
-1. Setup Proxies
-2. Select Applications
-3. Install Proxy Applications
-4. Remove Proxy Applications
-5. Show Installed Applications
-6. View Proxies
-7. Reset Proxies
-0. Quit
-
-Select an option (1-7): 
-```
+![image](https://github.com/user-attachments/assets/68d38e42-5ee2-46b5-9789-762165dc402f)
 
 > ℹ️ As this is the first proxy feature release, it will come with some limitations. As future updates are rolled out, expect for this to be further refined and enhanced.
 
