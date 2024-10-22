@@ -54,7 +54,9 @@ Stopping, starting and removing non-proxy applications won't affect proxy applic
 Applications that is enabled or disabled in Income Generator is separate from that defined in the Proxy menu.
 
 ## Current Supported Apps
-As of now, applications with defined port numbers and with unique UUID's auto-generated are currently not supported. Please refrain from installing them or you will cause issues with your current setup.
+As of now, applications with defined port numbers and with unique UUID's auto-generated are currently not supported. Please refrain from installing them or you will cause issues with your current setup. Future updates will support these.
+
+Check the table below for list of applications that currently supported via multi-proxy.
 
 | Application | Supported | Max Devices | Application | Supported | Max Devices |
 | --- | :---:| :---: | --- | :---: | :---: |
