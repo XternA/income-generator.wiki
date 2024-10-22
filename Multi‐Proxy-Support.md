@@ -20,7 +20,7 @@ The following are a list of supported proxy model schemas.
 
 | HTTP | Socks 4 | Socks 5 | Shadowsocks | Relay |
 
-Proxy usage are usually against the Terms of Service for certain applications, if used respectfully, will allow you to scale your earnings. It is also strongly recommended to use personal private (not hosting/data center IP) proxies that won't get flagged as proxies and always respect the ToS of each application to avoid getting banned or account termination
+⚠️ Be aware that proxy usage are usually against the Terms of Service for certain applications, if used respectfully, will allow you to scale your earnings. It is also strongly recommended to use personal private (not hosting/data center IP) proxies that won't get flagged as proxies and always respect the ToS of each application to avoid getting banned or account termination
 
 ## Installation
 Configure application credentials with `Setup Configuration` in Income Generator or via CLI `igm setup`. Then, run IGM's proxy menu to setup proxy entries and deploy proxy applications.
