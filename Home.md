@@ -20,6 +20,7 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 5. [Enable & Disable Applications](wiki/Enable-&-Disable-Applications)
 6. [Quick Actions](wiki/Quick-Actions)
 7. [Selective App Installation](wiki/App-Installation)
+8. [Deploy Proxy Applications](wiki/Multi‐Proxy-Support)
 
 ### Usefulness
 1. [Keys & IDs](wiki/Keys-and-IDs)
