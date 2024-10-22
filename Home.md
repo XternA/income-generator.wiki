@@ -25,8 +25,10 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 ### Usefulness
 1. [Keys & IDs](wiki/Keys-and-IDs)
 2. [Payouts & Withdrawals](wiki/Payouts-&-Withdrawals)
-3. [Peer2Proft](wiki/Peer2Profit)
-4. [NodePay](wiki/NodePay)
+3. [Proxy Providers](wiki/Proxy-Providers)
+4. [Peer2Proft](wiki/Peer2Profit)
+5. [NodePay](wiki/NodePay)
+
 
 ### Troubleshoot
 1. [Resource Limits - Enabling CGroups](wiki/Enabling-CGroups)
