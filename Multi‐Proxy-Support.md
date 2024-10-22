@@ -67,17 +67,17 @@ As of now, applications with defined port numbers and with unique UUID's auto-ge
 
 Check the table below for list of applications that currently supported via multi-proxy.
 
-| Application | Supported | Max Devices | Application | Supported | Max Devices |
-| --- | :---:| :---: | --- | :---: | :---: |
-| **EARNAPP**        | :x:                | 15        | **SPEEDSHARE**  | :x:                | Unlimited |
-| **HONEYGAIN**      | :x:                | 10        | **SPIDE**       | :x:                | Unlimited |
-| **PEER2PROFIT**    | :white_check_mark: | Unlimited | **GRASS**       | :white_check_mark: | Unlimited |
-| **TRAFFMONETIZER** | :white_check_mark: | Unlimited | **MYSTERIUM**   | :x:                | Unlimited |
-| **PAWNS**          | :white_check_mark: | Unlimited | **BITPING**     | :white_check_mark: | Unlimited |
-| **REPOCKET**       | :white_check_mark: | Unlimited | **GAGANODE**    | :white_check_mark: | Unlimited |
-| **PACKETSTREAM**   | :white_check_mark: | Unlimited | **NODEPAY**     | :white_check_mark: | 250       |
-| **PROXYRACK**      | :x:                | 500       | **BEARSHARE**   | :white_check_mark: | Unlimited |
-| **PROXYLITE**      | :white_check_mark: | Unlimited | **PACKETSHARE** | :white_check_mark: | Unlimited |
-| **EARNFM**         | :white_check_mark: | Unlimited |
+| Application | Supported | Max Devices | | Application | Supported | Max Devices |
+| --- | :---:| :---: | :---: | --- | :---: | :---: |
+| **EARNAPP**        | :x:                | 15        | | **SPEEDSHARE**  | :x:                | Unlimited |
+| **HONEYGAIN**      | :white_check_mark: | 10        | | **SPIDE**       | :x:                | Unlimited |
+| **PEER2PROFIT**    | :white_check_mark: | Unlimited | | **GRASS**       | :white_check_mark: | Unlimited |
+| **TRAFFMONETIZER** | :white_check_mark: | Unlimited | | **MYSTERIUM**   | :x:                | Unlimited |
+| **PAWNS**          | :white_check_mark: | Unlimited | | **BITPING**     | :white_check_mark: | Unlimited |
+| **REPOCKET**       | :white_check_mark: | Unlimited | | **GAGANODE**    | :white_check_mark: | Unlimited |
+| **PACKETSTREAM**   | :white_check_mark: | Unlimited | | **NODEPAY**     | :white_check_mark: | 250       |
+| **PROXYRACK**      | :x:                | 500       | | **BEARSHARE**   | :white_check_mark: | Unlimited |
+| **PROXYLITE**      | :white_check_mark: | Unlimited | | **PACKETSHARE** | :white_check_mark: | Unlimited |
+| **EARNFM**         | :white_check_mark: | Unlimited | |
 
 ‼️ Be careful when deploying proxy for applications which has limits to the amount of devices that can be added, specifically ones that can't be removed once the device has been registered to the account.
