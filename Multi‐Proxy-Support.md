@@ -47,7 +47,7 @@ Proxy Protocol: Socks5
 
 All deployed proxy applications can be easily viewed with `igm show`. If there are non-proxy applications as well, the list will be grouped.
 
-Stopping, starting and removing non-proxy applications won't affect proxy applications that's currently deployed.
+Stopping, starting and removing non-proxy applications won't affect proxy applications that's currently deployed. All proxy applications are managed via the proxy menu or CLI.
 
 ### Application Selection
 
@@ -71,4 +71,4 @@ Check the table below for list of applications that currently supported via mult
 | **PROXYLITE**      | :white_check_mark: | Unlimited | **PACKETSHARE** | :white_check_mark: | Unlimited |
 | **EARNFM**         | :white_check_mark: | Unlimited |
 
-‼️ Be careful when deploying proxy for applications have a limit to the amount of devices that can be added, specifically ones that can't be removed once the device has been registered to the account.
+‼️ Be careful when deploying proxy for applications which has limits to the amount of devices that can be added, specifically ones that can't be removed once the device has been registered to the account.
