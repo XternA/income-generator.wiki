@@ -45,7 +45,7 @@ Proxy Protocol: Socks5
  -> packetshare-2
 ```
 
-All deployed proxy applications can be easily viewed with `igm show`. If there are non-proxy applications as well, then list will be grouped.
+All deployed proxy applications can be easily viewed with `igm show`. If there are non-proxy applications as well, the list will be grouped.
 
 Stopping, starting and removing non-proxy applications won't affect proxy applications that's currently deployed.
 
