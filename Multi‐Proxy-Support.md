@@ -1,5 +1,3 @@
-> Work in progress 👷🏻
-
 ```markdown
 Income Generator Proxy Manager
 ----------------------------------------
@@ -32,6 +30,7 @@ igm proxy
 CLI commands for proxy operation is also available. See `igm help` for a list of commands.
 
 ## Installation
+Configure application credentials with `Setup Configuration` in Income Generator or via CLI `igm setup`. Then, run IGM's proxy menu to setup proxy entries and deploy proxy applications.
 
 Proxy entries must be defined with the following schema format:
 
@@ -40,7 +39,7 @@ Proxy entries must be defined with the following schema format:
 - **Without Authentication**
   - protocol://proxy_url:proxy_port
 
-When installing proxy applications, it will show details of the application grouping as shown:
+On deploying proxy applications, each application is grouped under each deploying proxy entry as shown:
 
 ```java
 Total Proxies: 6
@@ -62,6 +61,10 @@ Proxy Protocol: Socks5
  -> packetshare-2
 ```
 
+All deployed proxy applications can be easily viewed with `igm show`. If there are non-proxy applications as well, then list will be grouped.
+
+Stopping, starting and removing non-proxy applications won't affect proxy applications.
+
 ## Current Supported Apps
 As of now, applications with defined port numbers and with unique UUID's auto-generated are currently not supported. Please refrain from installing them or you will cause issues with your current setup.
 
@@ -78,4 +81,4 @@ As of now, applications with defined port numbers and with unique UUID's auto-ge
 | **PROXYLITE**      | :white_check_mark: | Unlimited | **PACKETSHARE** | :white_check_mark: | Unlimited |
 | **EARNFM**         | :white_check_mark: | Unlimited |
 
-Be careful when deploying proxy for applications have a limit to the amount of devices that can be added, specifically ones that can't be removed once the device has been registered to the account.
+‼️ Be careful when deploying proxy for applications have a limit to the amount of devices that can be added, specifically ones that can't be removed once the device has been registered to the account.
