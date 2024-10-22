@@ -26,7 +26,7 @@ Proxy entries must be defined with the following schema format:
 On deploying proxy applications, each application is grouped under each deploying proxy entry as shown:
 
 ```java
-Total Proxies: 6
+Total Proxies: 
 
 [ Installing Proxy Set 1 ]
 Proxy Address:  231.482.86.178:2242
