@@ -5,11 +5,13 @@
 
 Release [**v1.11**](https://github.com/XternA/income-generator/releases/tag/1.11)
 
-- Multi-Proxy support is now supported in IGM.
+- Proxy menu is independent from IGM's main interface.
 - Easily scale and deploy proxy applications alongside non-proxy applications.
 - Proxy applications scaled based on the number of proxy entries defined.
 - Traffmonetizer container name is changed from `tm` to `traffmonetizer`, will require redeploying.
 - Selective applications is independent on both non-proxy and proxy applications.
+- `Watchtower` responsible for managing application image updates will be re-configured and deployed accordingly whether there's proxy application deployed, either or both.
+- Improve performance with docker logs are now much smaller with no rolling logs.
 
 Refer to [release v1.11](https://github.com/XternA/income-generator/releases/tag/1.11) for the latest changes and update instructions before updating to this version.
 
