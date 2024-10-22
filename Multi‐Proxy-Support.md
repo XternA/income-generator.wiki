@@ -13,6 +13,8 @@ igm proxy
 ```
 CLI commands for proxy operation is also available. See `igm help` for a list of commands.
 
+When deploying proxy applications, a reasonable number of devices to register on the account is around 10 devices. Being greedy and scaling 50 instances per account is very likely to result in your account being terminated.
+
 ## Supported Proxy Model
 See here for a list of [proxy providers](Proxy-Providers) available for use.
 
