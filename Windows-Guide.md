@@ -24,9 +24,14 @@ After the operation finishes, restart Windows. Then, open the command line as ad
 wsl --set-default-version 2
 ```
 
+Update WSL in case it requires updating first:
+```batch
+wsl --update
+```
+
 Now on the command line type:
 ```batch
-wsl --install
+wsl --install -d Ubuntu
 ```
 This will configure and install WSL2 with Ubuntu as the distro.
 
