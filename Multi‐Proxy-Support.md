@@ -13,6 +13,13 @@ igm proxy
 ```
 CLI commands for proxy operation is also available. See `igm help` for a list of commands.
 
+## Supported Schema
+See here for a list of [proxy providers](wiki/Proxy-Providers).
+
+- Socks5/4
+- HTTP
+- Relay
+
 ## Installation
 Configure application credentials with `Setup Configuration` in Income Generator or via CLI `igm setup`. Then, run IGM's proxy menu to setup proxy entries and deploy proxy applications.
 
