@@ -65,6 +65,10 @@ All deployed proxy applications can be easily viewed with `igm show`. If there a
 
 Stopping, starting and removing non-proxy applications won't affect proxy applications.
 
+### Application Selection
+
+Applications that is enabled or disabled in Income Generator is separate from that defined in the Proxy menu.
+
 ## Current Supported Apps
 As of now, applications with defined port numbers and with unique UUID's auto-generated are currently not supported. Please refrain from installing them or you will cause issues with your current setup.
 
