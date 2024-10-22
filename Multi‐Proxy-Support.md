@@ -14,7 +14,7 @@ igm proxy
 CLI commands for proxy operation is also available. See `igm help` for a list of commands.
 
 ## Supported Schema
-See here for a list of [proxy providers](wiki/Proxy-Providers).
+See here for a list of [proxy providers](Proxy-Providers).
 
 - Socks5/4
 - HTTP
