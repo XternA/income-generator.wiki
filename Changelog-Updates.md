@@ -1,5 +1,17 @@
 ### Check here for the latest updates:
 
+# 2024-10-25
+** Optimisation and Improvements
+
+Release [**v1.11.1**](https://github.com/XternA/income-generator/releases/tag/1.11.1)
+
+This is a minor release with overall improvements and optimisation to the tool.
+
+**What's New:**
+- Dynamically fetch the right application image tag based on arch type if available instead of defaulting to `amd64`.
+- Update `Earnapp` and `Bearshare` image base. Bearshare should work better on both `x86_64` and `ARM` systems, now using official image.
+- Added new CLI option `igm clean` will clean up stopped orphan applications, volumes and downloaded image associated.
+
 ## 2024-10-22
 **Multi-Proxy Support 🌐🚀🎉**
 
