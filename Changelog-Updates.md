@@ -1,7 +1,7 @@
 ### Check here for the latest updates:
 
 # 2024-10-25
-** Optimisation and Improvements **
+**Optimisation and Improvements**
 
 Release [**v1.11.1**](https://github.com/XternA/income-generator/releases/tag/1.11.1)
 
