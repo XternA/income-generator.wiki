@@ -75,7 +75,7 @@ Check the table below for list of applications that currently supported via mult
 | **HONEYGAIN**      | :white_check_mark: | 10        | | **SPIDE**       | :x:                | Unlimited |
 | **PEER2PROFIT**    | :white_check_mark: | Unlimited | | **GRASS**       | :white_check_mark: | Unlimited |
 | **TRAFFMONETIZER** | :white_check_mark: | Unlimited | | **MYSTERIUM**   | :x:                | Unlimited |
-| **PAWNS**          | :white_check_mark: | Unlimited | | **BITPING**     | :white_check_mark: | Unlimited |
+| **PAWNS**          | :white_check_mark: | Unlimited | | **BITPING**     | :x:                | Unlimited |
 | **REPOCKET**       | :white_check_mark: | Unlimited | | **GAGANODE**    | :white_check_mark: | Unlimited |
 | **PACKETSTREAM**   | :white_check_mark: | Unlimited | | **NODEPAY**     | :white_check_mark: | 250       |
 | **PROXYRACK**      | :x:                | 500       | | **BEARSHARE**   | :white_check_mark: | Unlimited |
