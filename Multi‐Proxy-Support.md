@@ -71,14 +71,14 @@ Check the table below for list of applications that currently supported via mult
 
 | Application | Supported | Max Devices | | Application | Supported | Max Devices |
 | --- | :---:| :---: | :---: | --- | :---: | :---: |
-| **EARNAPP**        | :x:                | 15        | | **SPEEDSHARE**  | :x:                | Unlimited |
-| **HONEYGAIN**      | :white_check_mark: | 10        | | **SPIDE**       | :x:                | Unlimited |
+| **EARNAPP**        | :white_check_mark: | 15        | | **SPEEDSHARE**  | :white_check_mark: | Unlimited |
+| **HONEYGAIN**      | :white_check_mark: | 10        | | **SPIDE**       | :white_check_mark: | Unlimited |
 | **PEER2PROFIT**    | :white_check_mark: | Unlimited | | **GRASS**       | :white_check_mark: | Unlimited |
 | **TRAFFMONETIZER** | :white_check_mark: | Unlimited | | **MYSTERIUM**   | :x:                | Unlimited |
-| **PAWNS**          | :white_check_mark: | Unlimited | | **BITPING**     | :x:                | Unlimited |
+| **PAWNS**          | :white_check_mark: | Unlimited | | **BITPING**     | :white_check_mark: | Unlimited |
 | **REPOCKET**       | :white_check_mark: | Unlimited | | **GAGANODE**    | :white_check_mark: | Unlimited |
 | **PACKETSTREAM**   | :white_check_mark: | Unlimited | | **NODEPAY**     | :white_check_mark: | 250       |
-| **PROXYRACK**      | :x:                | 500       | | **BEARSHARE**   | :white_check_mark: | Unlimited |
+| **PROXYRACK**      | :white_check_mark: | 500       | | **BEARSHARE**   | :white_check_mark: | Unlimited |
 | **PROXYLITE**      | :white_check_mark: | Unlimited | | **PACKETSHARE** | :white_check_mark: | Unlimited |
 | **EARNFM**         | :white_check_mark: | Unlimited | |
 
