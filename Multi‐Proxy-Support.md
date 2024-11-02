@@ -64,10 +64,27 @@ Stopping, starting and removing non-proxy applications won't affect proxy applic
 
 Applications that is enabled or disabled in Income Generator is separate from that defined in the Proxy menu.
 
-## Current Supported Apps
-As of now, applications with defined port numbers and with unique UUID's auto-generated are currently not supported. Please refrain from installing them or you will cause issues with your current setup. Future updates will support these.
+## Applications with UUID
+When installing and scaling proxy applications with a unique identifier (UUID) will require special attention.
 
-Check the table below for list of applications that currently supported via multi-proxy.
+IGM will auto-generate corresponding amount of UUIDs matching the number of proxy entries defined and will auto scale. Even if you previously have 5 proxies and now only deploy 2 proxies, if the application already has a pool of UUIDs created, it will just pick from the pool in order.
+
+Generated UUIDs are created during the install phase if the application requiring this is marked for installation. After installation, it can be viewed from the proxy menu or via CLI command. 
+
+This will show only the UUIDs currently in active. The full list of IDs can be viewed within the proxy menu.
+
+```
+igm proxy id
+```
+
+View all the active applications and instructions for registering their device ID associated with the account.
+
+![image](https://github.com/user-attachments/assets/ff6bea2a-7f9e-45d1-8eca-a90fa996927c)
+
+⚠️ Generated UUIDs are persisted even when resetting IGM tool and can only be done in the proxy menu. All proxy applications must be removed before you can edit/remove the generated IDs. Note that removing will remove for all applications.
+
+## Current Supported Apps
+Table below defines the applications that currently supported via multi-proxy. Please refrain from installing any that's not supported or you will cause issues with your current setup. Future updates will support these.
 
 | Application | Supported | Max Devices | | Application | Supported | Max Devices |
 | --- | :---:| :---: | :---: | --- | :---: | :---: |
