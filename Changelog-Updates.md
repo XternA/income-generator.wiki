@@ -7,7 +7,7 @@ Release [**v1.11.2**](https://github.com/XternA/income-generator/releases/tag/1.
 
 This release improves on the initial proxy feature with support for applications with UUIDs and overall system improvements.
 
-**New Supported Applications:**
+**New Proxy Supported Applications:**
 - EarnApp
 - Proxyrack
 - Speedshare
