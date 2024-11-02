@@ -1,5 +1,20 @@
 ### Check here for the latest updates:
 
+# 2024-11-01
+**Enhanced Proxy Functionality 🚀✨**
+
+Release [**v1.11.2**](https://github.com/XternA/income-generator/releases/tag/1.11.2)
+
+This release improves on the initial proxy feature with support for applications with UUIDs and overall system improvements.
+
+**New Supported Applications:**
+- EarnApp
+- Proxyrack
+- Speedshare
+- Spide
+
+Refer to [release v1.11.2](https://github.com/XternA/income-generator/releases/tag/1.11.2) for release notes.
+
 # 2024-10-25
 **Optimisation and Improvements 🛠️**
 
