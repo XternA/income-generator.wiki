@@ -36,6 +36,13 @@ Proxy entries must be defined with the following schema format:
 - **Without Authentication**
   - `protocol://ip:port`
 
+### Proxy Setup Example
+Via the `Setup Proxies` option in the Proxy menu or via CLI command `igm proxy setup`, you can configure and define your proxy entries like the example.
+
+![image](https://github.com/user-attachments/assets/6804bb61-be68-43ac-ae9a-33ee2e69adb5)
+
+### Application Deployment
+
 On deploying proxy applications, each application is grouped under each deploying proxy entry as shown:
 
 ```java
