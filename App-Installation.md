@@ -25,9 +25,9 @@ Service applications are supplementary, that are not considered primary income s
 
 For instance, applications like `Honeygain` and `Bearshare` offer daily rewards that contribute to your total earnings. However, these rewards require you to manually log into the dashboard each day to claim them, but only if you have met the required threshold; otherwise, frequent checking is necessary.
 
-![image](https://github.com/user-attachments/assets/b26136f0-2561-47f9-8442-64be28f16d08)
-
 These service applications or bots automate this process, handling the daily tasks without the need for manual intervention.
+
+![image](https://github.com/user-attachments/assets/b26136f0-2561-47f9-8442-64be28f16d08)
 
 Applications of this nature will be categorized under the `Service` type.
 
