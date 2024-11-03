@@ -27,6 +27,8 @@ The following are a list of supported proxy model schemas.
 ## Installation
 Configure application credentials with `Setup Configuration` in Income Generator or via CLI `igm setup` first. Then run IGM's proxy menu to setup proxy entries and deploy proxy applications.
 
+It is possible to deploy applications through proxy only if you already have applications using standard IP address, but running the setup configuration first is still required as the config are shared between non-proxy and proxy deployment.
+
 Proxy entries must be defined with the following schema format:
 
 - **With Authentication**
