@@ -25,6 +25,8 @@ The following are a list of supported proxy model schemas.
 ⚠️ Be aware that proxy usage are usually against the Terms of Service for certain applications, if used respectfully, will allow you to scale your earnings. It is also strongly recommended to use private residential (not hosting/data center IP) proxies that won't get flagged as proxies and always respect the ToS of each application to avoid getting banned or account termination.
 
 ## Installation
+> ℹ️ If you're using the tool for the first time and are unfamiliar with the setup, see [Using the tool](wiki/Using-The-Tool) regarding using the tool.
+
 Configure application credentials with `Setup Configuration` in Income Generator or via CLI `igm setup` first. Then run IGM's proxy menu to setup proxy entries and deploy proxy applications.
 
 It is possible to deploy applications through proxy only if you already have applications using standard IP address, but running the setup configuration first is still required as the config are shared between non-proxy and proxy deployment.
