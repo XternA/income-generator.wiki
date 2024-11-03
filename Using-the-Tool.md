@@ -43,6 +43,8 @@ You will need to run the `Setup Configuration` option to set the credentials for
 
 All secrets are stored locally within the `.env` file.
 
+> If you only want to setup for certain applications and avoid setting up for other apps, see [Enable & Disable Applications](Enable-And-Disable-Applications). However you will still need to go through the setup again if you decided to enable certain applications that hasn't been configured, so it's best to setup now first.
+
 ## Configurations
 For example, you can also register the accounts from the tool itself. It will direct you to the browser to register the account along with some tips that you are required to do to register the device onto the account.
 
