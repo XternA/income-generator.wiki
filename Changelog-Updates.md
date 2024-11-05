@@ -1,5 +1,18 @@
 ### Check here for the latest updates:
 
+# 2024-11-05
+# Proxy Fix & Improvement 🛠️🔧
+
+Release [**v1.11.3**](https://github.com/XternA/income-generator/releases/tag/1.11.3)
+
+Small minor update to fix issue on proxy apps that don't show device instance due to non-unique hostname required.
+What's changed:
+- Hostname now appends a counter at the end, same as proxy applications layout.
+  - Required as some apps, specficially `Honeygain` won't show proxy instances if it shares the same hostname so it looks like there's no extra devices
+- Update Windows bootstrap script to auto install `git` if not found and `winget` is available on the host machine. `Git` is a require prerequisite binary.
+
+Refer to [release v1.11.3](https://github.com/XternA/income-generator/releases/tag/1.11.3) for release notes.
+
 # 2024-11-01
 **Enhanced Proxy Functionality 🚀✨**
 
