@@ -10,6 +10,7 @@ What's changed:
 - Hostname now appends a counter at the end, same as proxy applications layout.
   - Required as some apps, specficially `Honeygain` won't show proxy instances if it shares the same hostname so it looks like there's no extra devices
 - Update Windows bootstrap script to auto install `git` if not found and `winget` is available on the host machine. `Git` is a require prerequisite binary.
+  - Windows uses can update the bootstrap script by just downloading the script: `curl -o %APPDATA%\IGM\igm.bat --create-dirs --ssl-no-revoke -L https://raw.githubusercontent.com/XternA/income-generator/main/start.bat`
 
 Refer to [release v1.11.3](https://github.com/XternA/income-generator/releases/tag/1.11.3) for release notes.
 
