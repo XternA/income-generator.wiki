@@ -69,7 +69,7 @@ Proxy Protocol: Socks5
 
 All deployed proxy applications can be easily viewed with `igm show`. Example below. If there are non-proxy applications as well, the list will be grouped.
 
-![image](https://github.com/user-attachments/assets/d20b2afe-fb78-418d-9b0e-10a4f1932306)
+![image](https://github.com/user-attachments/assets/2837714a-c757-415a-b372-f016eda2a3dc)
 
 Stopping, starting and removing non-proxy applications won't affect proxy applications that's currently deployed. All proxy applications are managed via the proxy menu or CLI.
 
