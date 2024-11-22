@@ -1,7 +1,19 @@
 ### Check here for the latest updates:
 
+# 2024-11-22
+**Refinement & Updated Grass Image 🛠️🎉**
+
+This is a small update with overall tool experience refinement and updated Grass image for better earning rate.
+
+## What's Changed
+- Overall tool experience refinement. Now notifies of container runtime isn't installed.
+- Update Grass image to use community version for increased earning rate from `1.0x` to `1.25x`.
+   - Redeploy the application to change the image type and move to this version of the Grass application with higher earning rate.
+
+Refer to [release v1.11.4](https://github.com/XternA/income-generator/releases/tag/1.11.4) for release notes.
+
 # 2024-11-05
-# Proxy Fix & Improvement 🛠️🔧
+**Proxy Fix & Improvement 🛠️🔧**
 
 Release [**v1.11.3**](https://github.com/XternA/income-generator/releases/tag/1.11.3)
 
