@@ -8,6 +8,7 @@ This is a small update with overall tool experience refinement and updated Grass
 - Overall tool experience refinement. Now notifies of container runtime isn't installed.
 - Update Grass image to use community version for increased earning rate from `1.0x` to `1.25x`.
    - Redeploy the application to change the image type and move to this version of the Grass application with higher earning rate.
+   - `igm show proxy` has been improved. You many now filter by proxy set, e.g. `igm show proxy 2` will show proxy set two apps bound to the second proxy IP address in your proxy entry.
 
 Refer to [release v1.11.4](https://github.com/XternA/income-generator/releases/tag/1.11.4) for release notes.
 
