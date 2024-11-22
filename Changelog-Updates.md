@@ -5,7 +5,6 @@
 
 This is a small update with overall tool experience refinement and updated Grass image for better earning rate.
 
-## What's Changed
 - Overall tool experience refinement. Now notifies of container runtime isn't installed.
 - Update Grass image to use community version for increased earning rate from `1.0x` to `1.25x`.
    - Redeploy the application to change the image type and move to this version of the Grass application with higher earning rate.
