@@ -1,5 +1,16 @@
 ### Check here for the latest updates:
 
+# 2024-12-16
+**Proxy Issue Fix 🛠️**
+
+Release [**v1.11.6**](https://github.com/XternA/income-generator/releases/tag/1.11.6)
+
+This release fixes the recent issue when trying to deploy proxy applications and being hit with either `Operation not permitted` or `namespace path` error preventing all applications from being deployed correctly.
+
+To fix the issue, update the IGM tool to the latest version. Run Proxy menu to remove and re-install the proxy applications or via CLI command `igm proxy remove` followed by `igm proxy install`.
+
+Refer to [release v1.11.6](https://github.com/XternA/income-generator/releases/tag/1.11.6) for release notes.
+
 # 2024-11-22
 **Refinement & Updated Grass Image 🛠️🎉**
 
