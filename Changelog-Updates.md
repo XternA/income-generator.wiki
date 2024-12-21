@@ -1,5 +1,12 @@
 ### Check here for the latest updates:
 
+# 2024-12-21
+**Auto UUID Generating Issue Fix 🛠️**
+
+Release [**v1.11.7**](https://github.com/XternA/income-generator/releases/tag/1.11.7)
+
+This minor release fixes the issue when setting credentials for applications and those that require a UUID when generating, the UUID isn't shown to the user after it has been generated.
+
 # 2024-12-16
 **Proxy Issue Fix 🛠️**
 
