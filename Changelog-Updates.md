@@ -1,3 +1,5 @@
+> This page will be terminated soon - Refer to each release note for each update release.
+
 ### Check here for the latest updates:
 
 # 2024-12-21
