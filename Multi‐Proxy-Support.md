@@ -110,6 +110,6 @@ Table below defines the applications that currently supported via multi-proxy. P
 | **PACKETSTREAM**   | :white_check_mark: | Unlimited | | **NODEPAY**     | :white_check_mark: | 250       |
 | **PROXYRACK**      | :white_check_mark: | 500       | | **BEARSHARE**   | :white_check_mark: | Unlimited |
 | **PROXYLITE**      | :white_check_mark: | Unlimited | | **PACKETSHARE** | :white_check_mark: | Unlimited |
-| **EARNFM**         | :white_check_mark: | Unlimited | |
+| **EARNFM**         | :white_check_mark: | Unlimited | | **NETWORK3 AI** | :white_check_mark: | Unlimited |
 
 ‼️ Be careful when deploying proxy for applications which has limits to the amount of devices that can be added, specifically ones that can't be removed once the device has been registered to the account.
