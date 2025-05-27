@@ -36,4 +36,4 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 
 ### Reference
 1. [FAQ](wiki/FAQ)
-2. [Changelog Updates](wiki/Changelog-Updates)
+2. [Release changelogs](https://github.com/XternA/income-generator/releases)
