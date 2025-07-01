@@ -1,6 +1,6 @@
 > ⚠️ This page is for macOS platform users only.
 
-macOS users looking for a lightweight alternative to Docker Desktop can install and run Colima instead wit no GUI overhead.
+macOS users looking for a lightweight alternative to Docker Desktop can install and run Colima instead with no GUI overhead.
 
 Colima can be installed through IGM menu. Alternatively, you can run the IGM CLI command `igm runtime`. You'll need to remove Docker first before installing Colima.
 
