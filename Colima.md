@@ -15,6 +15,6 @@ The following table shows the resource allocation:
 | Default Setup          | 1      | 2      | 10     |
 | Recommended            | 2      | 4      | 20     |
 
-You can configure Colima at anytime via IGM menu or via CLI `igm runtime`. When configuring, IGM will dynamically detect your system resource and will allow you to allocate 75% of resource. In practice, you won't be assign all of the resource, and follow the recommended is more than sufficient.
+You can configure Colima at any time via IGM menu or via CLI `igm runtime`. When configuring, IGM will dynamically detect your system resource and will allow you to allocate 75% of resource. In practice, you won't be assign all of the resource, and follow the recommended is more than sufficient.
 
 Additionally, since Colima doesn’t start automatically at boot, two Launch Agent plist files will be added to the host system. This allows macOS to automatically start and run Colima when the system starts. They are automatically removed when Colima is removed.
