@@ -23,7 +23,7 @@ Select an option (1-2):
 Choosing either option will install or uninstall docker completely from the host system. If Docker is already installed then nothing happens.
 
 ## macOS (Darwin)
-> macOS users may install and run Colima instead of Docker Desktop, and is highly recommended. Click here to refer to the [Colima page](/wiki/Colima).
+> macOS users may install and run Colima instead of Docker Desktop, and is highly recommended. Click here to refer to the [Colima page](wiki/Colima).
 
 Installing Docker directly via the tool on macOS is also fully supported. The tool uses the [Homebrew](https://brew.sh) package manager to automate this process, similar to Linux distro Ubunutu's `apt` package manager. This will be pre-installed when the tool starts for the first time and the binary isn't found on the system.
 
