@@ -21,6 +21,7 @@ This is the official wiki/documentation for Income Generator, an effortless pass
 6. [Quick Actions](wiki/Quick-Actions)
 7. [Selective App Installation](wiki/App-Installation)
 8. [Multi-Proxy Support](wiki/Multi‐Proxy-Support)
+9. [Colima Runtime](wiki/Colima-Runtime)
 
 ### Usefulness
 1. [Keys & IDs](wiki/Keys-and-IDs)
