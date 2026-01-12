@@ -96,20 +96,6 @@ View all the active applications and instructions for registering their device I
 
 ⚠️ Generated UUIDs are persisted even when resetting IGM tool and can only be done in the proxy menu. All proxy applications must be removed before you can edit/remove the generated IDs. Note that removing will remove for all applications.
 
-## Current Supported Apps
-Table below defines the applications that currently supported via multi-proxy. Please refrain from installing any that's not supported or you will cause issues with your current setup. Future updates will support these.
-
-| Application | Supported | Max Devices | | Application | Supported | Max Devices |
-| --- | :---:| :---: | :---: | --- | :---: | :---: |
-| **EARNAPP**        | :white_check_mark: | 15        | | **SPEEDSHARE**  | :white_check_mark: | Unlimited |
-| **HONEYGAIN**      | :white_check_mark: | 10        | | **SPIDE**       | :white_check_mark: | Unlimited |
-| **PEER2PROFIT**    | :white_check_mark: | Unlimited | | **GRASS**       | :white_check_mark: | Unlimited |
-| **TRAFFMONETIZER** | :white_check_mark: | Unlimited | | **MYSTERIUM**   | :x:                | Unlimited |
-| **PAWNS**          | :white_check_mark: | Unlimited | | **BITPING**     | :white_check_mark: | Unlimited |
-| **REPOCKET**       | :white_check_mark: | Unlimited | | **GAGANODE**    | :white_check_mark: | Unlimited |
-| **PACKETSTREAM**   | :white_check_mark: | Unlimited | | **NODEPAY**     | :white_check_mark: | 250       |
-| **PROXYRACK**      | :white_check_mark: | 500       | | **BEARSHARE**   | :white_check_mark: | Unlimited |
-| **PROXYLITE**      | :white_check_mark: | Unlimited | | **PACKETSHARE** | :white_check_mark: | Unlimited |
-| **EARNFM**         | :white_check_mark: | Unlimited | | **NETWORK3 AI** | :white_check_mark: | Unlimited |
+---
 
 ‼️ Be careful when deploying proxy for applications which has limits to the amount of devices that can be added, specifically ones that can't be removed once the device has been registered to the account.
