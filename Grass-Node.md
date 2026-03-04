@@ -1,0 +1,11 @@
+This guide explains how to obtain your Grass account User ID. You only need to do this once.
+
+1. Log into your Grass dashboard via: https://app.grass.io/dashboard
+2. Open browser DevTools (F12)
+3. Go to Application → Local Storage → https://app.grass.io
+4. Locate or search for `userId` in the filter box
+5. Copy the value — e.g. `12c57069-8285-3w31-774u-0w2160k59nvo`
+
+<img width="1265" height="358" src="https://github.com/user-attachments/assets/62768132-55fa-4060-92c1-e64a2a389ba5" />
+
+This is your User ID. It acts as your account identifier and is required to run the Grass node.
