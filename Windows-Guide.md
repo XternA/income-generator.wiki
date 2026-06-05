@@ -43,10 +43,3 @@ wsl
 This will switch from the Windows terminal to the Linux shell terminal. Now you're basically in Linux.
 
 Configure your username and password.
-
-## Docker Installation
-The tool is capable of installing Docker directly as it utilises the Windows Package Manager `Winget`.
-
-Despite WSL on Windows being a full-fledged Linux distribution, it does differ slightly. Even though the image used is Ubuntu, it won't be possible to install Docker from Ubuntu using the `apt`. It will need to resort to Windows space and use `Winget`.
-
-Refer to the [Docker Installation](Docker-Installation#windows) guide section for Windows to install Docker manually.
